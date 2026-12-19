@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T20:00:13+05:30",
- "generated_at_utc": "2026-11-28T14:30:13+00:00",
+ "generated_at": "2026-12-19T20:00:12+05:30",
+ "generated_at_utc": "2026-12-19T14:30:12+00:00",
  "profile": {
   "name": "Ankit bhargav",
   "image": "https://i.scdn.co/image/ab6775700000ee85f6b7c8aa14bed7ff98472e90",
@@ -9,37 +9,22 @@
  "tracks": {
   "short_term": [
    {
-    "id": "1WAsQuIjIdCiag6wfwC9e3",
-    "name": "Chhad De (From \"Meethe Mein Kya hai\")",
+    "id": "0EAnqEVLCcbRj3TXa6UC0K",
+    "name": "Tuu",
     "artists": [
-     "Mohit Chauhan",
-     "Akanksha Sethi",
-     "Amit Trivedi",
-     "Kumaar"
+     "Harrdy Sandhu",
+     "Rony Ajnali",
+     "Gill Machhrai",
+     "MixSingh"
     ],
-    "album": "Chhad De (From \"Meethe Mein Kya hai\")",
+    "album": "Tuu",
     "year": "2026",
-    "art": "https://i.scdn.co/image/ab67616d0000b27368b47794e0ac59be7aed8d35",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485168b47794e0ac59be7aed8d35",
-    "url": "https://open.spotify.com/track/1WAsQuIjIdCiag6wfwC9e3",
-    "duration_ms": 255486,
+    "art": "https://i.scdn.co/image/ab67616d0000b27326db11d13fafca4638ccb61f",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485126db11d13fafca4638ccb61f",
+    "url": "https://open.spotify.com/track/0EAnqEVLCcbRj3TXa6UC0K",
+    "duration_ms": 201854,
     "popularity": null,
     "rank": 1
-   },
-   {
-    "id": "3ThbiGsMJGSLOUHVxyFQQk",
-    "name": "Old Soul",
-    "artists": [
-     "Bruno Major"
-    ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/3ThbiGsMJGSLOUHVxyFQQk",
-    "duration_ms": 186666,
-    "popularity": null,
-    "rank": 2
    },
    {
     "id": "4uAQEXmgvtEDKQgeyYrlUd",
@@ -54,255 +39,22 @@
     "url": "https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd",
     "duration_ms": 157043,
     "popularity": null,
+    "rank": 2
+   },
+   {
+    "id": "3ThbiGsMJGSLOUHVxyFQQk",
+    "name": "Old Soul",
+    "artists": [
+     "Bruno Major"
+    ],
+    "album": "To Let A Good Thing Die",
+    "year": "2020",
+    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
+    "url": "https://open.spotify.com/track/3ThbiGsMJGSLOUHVxyFQQk",
+    "duration_ms": 186666,
+    "popularity": null,
     "rank": 3
-   },
-   {
-    "id": "07koEqsKHZTlGVMC9eoEjO",
-    "name": "The Most Beautiful Thing",
-    "artists": [
-     "Bruno Major"
-    ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/07koEqsKHZTlGVMC9eoEjO",
-    "duration_ms": 235426,
-    "popularity": null,
-    "rank": 4
-   },
-   {
-    "id": "1ai3itvPFcWilE9NX0JTCf",
-    "name": "Mera Mann Kehne Laga",
-    "artists": [
-     "Falak Shabbir"
-    ],
-    "album": "Latest Songs Of Ayushmann Khurrana",
-    "year": "2017",
-    "art": "https://i.scdn.co/image/ab67616d0000b27338a1f0f963bd1fbc349dd1e6",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485138a1f0f963bd1fbc349dd1e6",
-    "url": "https://open.spotify.com/track/1ai3itvPFcWilE9NX0JTCf",
-    "duration_ms": 227334,
-    "popularity": null,
-    "rank": 5
-   },
-   {
-    "id": "2oxJR1QaLRhLMDVZGhf2y2",
-    "name": "Chann (From \"Udta Teer\")",
-    "artists": [
-     "Sachin-Jigar",
-     "Arijit Singh",
-     "Amitabh Bhattacharya"
-    ],
-    "album": "Udta Teer (Original Motion Picture Soundtrack)",
-    "year": "2026",
-    "art": "https://i.scdn.co/image/ab67616d0000b273765858150b49389c64064f2c",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851765858150b49389c64064f2c",
-    "url": "https://open.spotify.com/track/2oxJR1QaLRhLMDVZGhf2y2",
-    "duration_ms": 217764,
-    "popularity": null,
-    "rank": 6
-   },
-   {
-    "id": "7u5B4ptccyg8T7NPfByhE7",
-    "name": "Tere Naina",
-    "artists": [
-     "Shankar Mahadevan",
-     "Shreya Ghoshal"
-    ],
-    "album": "Chandni Chowk To China",
-    "year": "2008",
-    "art": "https://i.scdn.co/image/ab67616d0000b2732e33f85b9e16a0659f3a0539",
-    "art_small": "https://i.scdn.co/image/ab67616d000048512e33f85b9e16a0659f3a0539",
-    "url": "https://open.spotify.com/track/7u5B4ptccyg8T7NPfByhE7",
-    "duration_ms": 255721,
-    "popularity": null,
-    "rank": 7
-   },
-   {
-    "id": "13n8ayQM6LzoB03N3sMGdE",
-    "name": "Hit and Run",
-    "artists": [
-     "Chezka"
-    ],
-    "album": "What the Body Remembers",
-    "year": "2026",
-    "art": "https://i.scdn.co/image/ab67616d0000b2735eccceb7a26a5c4afb9f7906",
-    "art_small": "https://i.scdn.co/image/ab67616d000048515eccceb7a26a5c4afb9f7906",
-    "url": "https://open.spotify.com/track/13n8ayQM6LzoB03N3sMGdE",
-    "duration_ms": 213488,
-    "popularity": null,
-    "rank": 8
-   },
-   {
-    "id": "1fd0jGrBcc5QgJ943ymvEh",
-    "name": "Khatu Shyam Ji Ki Aarti",
-    "artists": [
-     "Dinesh Mali"
-    ],
-    "album": "Khatu Shyam Ji Ki Aarti",
-    "year": "2017",
-    "art": "https://i.scdn.co/image/ab67616d0000b2734c7ab083e780d9f4f9931bb4",
-    "art_small": "https://i.scdn.co/image/ab67616d000048514c7ab083e780d9f4f9931bb4",
-    "url": "https://open.spotify.com/track/1fd0jGrBcc5QgJ943ymvEh",
-    "duration_ms": 241293,
-    "popularity": null,
-    "rank": 9
-   },
-   {
-    "id": "1kcV2LJxt5v0s2cEGtEJ5i",
-    "name": "Phir Se Ud Chala",
-    "artists": [
-     "Mohit Chauhan"
-    ],
-    "album": "Rockstar",
-    "year": "2011",
-    "art": "https://i.scdn.co/image/ab67616d0000b27354e544672baa16145d67612b",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485154e544672baa16145d67612b",
-    "url": "https://open.spotify.com/track/1kcV2LJxt5v0s2cEGtEJ5i",
-    "duration_ms": 268833,
-    "popularity": null,
-    "rank": 10
-   },
-   {
-    "id": "1lORkxEMmsCZqhoxcmk3A3",
-    "name": "Nothing",
-    "artists": [
-     "Bruno Major"
-    ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/1lORkxEMmsCZqhoxcmk3A3",
-    "duration_ms": 162797,
-    "popularity": null,
-    "rank": 11
-   },
-   {
-    "id": "1wIyr1y5wiWqo7nqbxHpWt",
-    "name": "FRIENDS",
-    "artists": [
-     "Marshmello",
-     "Anne-Marie"
-    ],
-    "album": "FRIENDS",
-    "year": "2018",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e2c879f3983d1488f2c3ca4e",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e2c879f3983d1488f2c3ca4e",
-    "url": "https://open.spotify.com/track/1wIyr1y5wiWqo7nqbxHpWt",
-    "duration_ms": 201733,
-    "popularity": null,
-    "rank": 12
-   },
-   {
-    "id": "32Ykg5VUcTyFVuMGEiopyd",
-    "name": "Ram Stuti",
-    "artists": [
-     "Mohit Chauhan"
-    ],
-    "album": "Ram Stuti",
-    "year": "2026",
-    "art": "https://i.scdn.co/image/ab67616d0000b2735736c65f41624f9723fb5b95",
-    "art_small": "https://i.scdn.co/image/ab67616d000048515736c65f41624f9723fb5b95",
-    "url": "https://open.spotify.com/track/32Ykg5VUcTyFVuMGEiopyd",
-    "duration_ms": 278399,
-    "popularity": null,
-    "rank": 13
-   },
-   {
-    "id": "51uEHUBV7YCrdNZoWRVJPc",
-    "name": "Yahan Koi Nahi",
-    "artists": [
-     "Punit Singh"
-    ],
-    "album": "Yahan Koi Nahi",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b27369415a131d012126d6b25e32",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485169415a131d012126d6b25e32",
-    "url": "https://open.spotify.com/track/51uEHUBV7YCrdNZoWRVJPc",
-    "duration_ms": 230421,
-    "popularity": null,
-    "rank": 14
-   },
-   {
-    "id": "59wr80gsfY0vahO5ixW8gt",
-    "name": "Rubaru",
-    "artists": [
-     "Jaan Nissar Lone",
-     "Kamal Khan"
-    ],
-    "album": "Ginny Weds Sunny (Original Motion Picture Soundtrack)",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273af197839541521fc4fdcb4e5",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851af197839541521fc4fdcb4e5",
-    "url": "https://open.spotify.com/track/59wr80gsfY0vahO5ixW8gt",
-    "duration_ms": 242181,
-    "popularity": null,
-    "rank": 15
-   },
-   {
-    "id": "5fjIpQa7O7ttgx64TN9lZR",
-    "name": "Kaun Tujhe (Armaan Malik Version)",
-    "artists": [
-     "Armaan Malik",
-     "Amaal Mallik"
-    ],
-    "album": "Kaun Tujhe (Armaan Malik Version)",
-    "year": "2017",
-    "art": "https://i.scdn.co/image/ab67616d0000b273fd244971869120f109bb2c36",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851fd244971869120f109bb2c36",
-    "url": "https://open.spotify.com/track/5fjIpQa7O7ttgx64TN9lZR",
-    "duration_ms": 160485,
-    "popularity": null,
-    "rank": 16
-   },
-   {
-    "id": "62z2Su8BBGvR50aOvdjPzW",
-    "name": "Invisible - from the Netflix Film Klaus",
-    "artists": [
-     "Zara Larsson"
-    ],
-    "album": "Invisible (from the Netflix Film Klaus)",
-    "year": "2019",
-    "art": "https://i.scdn.co/image/ab67616d0000b2735575cba54780e003302e1450",
-    "art_small": "https://i.scdn.co/image/ab67616d000048515575cba54780e003302e1450",
-    "url": "https://open.spotify.com/track/62z2Su8BBGvR50aOvdjPzW",
-    "duration_ms": 173975,
-    "popularity": null,
-    "rank": 17
-   },
-   {
-    "id": "6H7fLdt0AeWpuxUKXuXWrx",
-    "name": "Shree Hanuman Chalisa",
-    "artists": [
-     "Hariharan",
-     "Lalit Sen",
-     "Chander"
-    ],
-    "album": "Shree Hanuman Chalisa (Hanuman Ashtak)",
-    "year": "1992",
-    "art": "https://i.scdn.co/image/ab67616d0000b2735182ea98b2ea623977917597",
-    "art_small": "https://i.scdn.co/image/ab67616d000048515182ea98b2ea623977917597",
-    "url": "https://open.spotify.com/track/6H7fLdt0AeWpuxUKXuXWrx",
-    "duration_ms": 586075,
-    "popularity": null,
-    "rank": 18
-   },
-   {
-    "id": "6rn05wjqqgF86cDdPRAGaa",
-    "name": "To Let A Good Thing Die",
-    "artists": [
-     "Bruno Major"
-    ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/6rn05wjqqgF86cDdPRAGaa",
-    "duration_ms": 135013,
-    "popularity": null,
-    "rank": 19
    },
    {
     "id": "0ShD5dxdAfDHx01sm20ybX",
@@ -317,122 +69,11 @@
     "url": "https://open.spotify.com/track/0ShD5dxdAfDHx01sm20ybX",
     "duration_ms": 192920,
     "popularity": null,
-    "rank": 20
+    "rank": 4
    },
    {
-    "id": "0cyr8qR1UwjHSyiqTfqrBL",
-    "name": "Manju Mazha (from \"Aagathan\")",
-    "artists": [
-     "Shreya Ghoshal"
-    ],
-    "album": "Shreya Ghoshal My Favourite Malayalam Songs",
-    "year": "2025",
-    "art": "https://i.scdn.co/image/ab67616d0000b2733dab5505d88c9880597ccec2",
-    "art_small": "https://i.scdn.co/image/ab67616d000048513dab5505d88c9880597ccec2",
-    "url": "https://open.spotify.com/track/0cyr8qR1UwjHSyiqTfqrBL",
-    "duration_ms": 314266,
-    "popularity": null,
-    "rank": 21
-   },
-   {
-    "id": "2eTkxblLeqdTSsb2ivafDX",
-    "name": "Galliyan Returns (From \"Ek Villain Returns\")",
-    "artists": [
-     "Ankit Tiwari",
-     "Manoj Muntashir"
-    ],
-    "album": "Galliyan Returns (From \"Ek Villain Returns\")",
-    "year": "2022",
-    "art": "https://i.scdn.co/image/ab67616d0000b273b5cb29fed38ae4bc22baa515",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851b5cb29fed38ae4bc22baa515",
-    "url": "https://open.spotify.com/track/2eTkxblLeqdTSsb2ivafDX",
-    "duration_ms": 350011,
-    "popularity": null,
-    "rank": 22
-   },
-   {
-    "id": "2qxmye6gAegTMjLKEBoR3d",
-    "name": "Let Me Down Slowly",
-    "artists": [
-     "Alec Benjamin"
-    ],
-    "album": "Narrated For You",
-    "year": "2018",
-    "art": "https://i.scdn.co/image/ab67616d0000b273459d675aa0b6f3b211357370",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851459d675aa0b6f3b211357370",
-    "url": "https://open.spotify.com/track/2qxmye6gAegTMjLKEBoR3d",
-    "duration_ms": 169353,
-    "popularity": null,
-    "rank": 23
-   },
-   {
-    "id": "4Mnk2m87u1a3B1UOZo5yZh",
-    "name": "Kurumozhiyude (from \"Chattakkari (Malayalam Film)\")",
-    "artists": [
-     "Shreya Ghoshal"
-    ],
-    "album": "Shreya Ghoshal My Favourite Malayalam Songs",
-    "year": "2025",
-    "art": "https://i.scdn.co/image/ab67616d0000b2733dab5505d88c9880597ccec2",
-    "art_small": "https://i.scdn.co/image/ab67616d000048513dab5505d88c9880597ccec2",
-    "url": "https://open.spotify.com/track/4Mnk2m87u1a3B1UOZo5yZh",
-    "duration_ms": 283729,
-    "popularity": null,
-    "rank": 24
-   },
-   {
-    "id": "7alL40aYhYXlnSuqiAUDCu",
-    "name": "Saraswati Aarti",
-    "artists": [
-     "Eshwari Pandit",
-     "Sneha Suresh",
-     "Ankita Joshi"
-    ],
-    "album": "Saraswati",
-    "year": "2001",
-    "art": "https://i.scdn.co/image/ab67616d0000b2732d99cfda6841b10900401e37",
-    "art_small": "https://i.scdn.co/image/ab67616d000048512d99cfda6841b10900401e37",
-    "url": "https://open.spotify.com/track/7alL40aYhYXlnSuqiAUDCu",
-    "duration_ms": 395666,
-    "popularity": null,
-    "rank": 25
-   },
-   {
-    "id": "0uAjnsZ6ZwvQvl7lhYM2KF",
-    "name": "Kuchh Na Kaho",
-    "artists": [
-     "Sanam",
-     "Shirley Setia",
-     "R. D. Burman"
-    ],
-    "album": "Kuchh Na Kaho - Sanam And Shirley Setia",
-    "year": "2015",
-    "art": "https://i.scdn.co/image/ab67616d0000b273628bb50964b55612040763ea",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851628bb50964b55612040763ea",
-    "url": "https://open.spotify.com/track/0uAjnsZ6ZwvQvl7lhYM2KF",
-    "duration_ms": 235680,
-    "popularity": null,
-    "rank": 26
-   },
-   {
-    "id": "1CKf0hCWwMGhSsvWjmg34n",
-    "name": "Muntazir",
-    "artists": [
-     "Danyal Zafar",
-     "Momina Mustehsan"
-    ],
-    "album": "Coke Studio Season 10: Episode 1",
-    "year": "2017",
-    "art": "https://i.scdn.co/image/ab67616d0000b2730a8f94c8bcc814f0fb389bdf",
-    "art_small": "https://i.scdn.co/image/ab67616d000048510a8f94c8bcc814f0fb389bdf",
-    "url": "https://open.spotify.com/track/1CKf0hCWwMGhSsvWjmg34n",
-    "duration_ms": 337000,
-    "popularity": null,
-    "rank": 27
-   },
-   {
-    "id": "1NPW2NXMFicYNlIEoQRrht",
-    "name": "I'll Sleep When I'm Older",
+    "id": "07koEqsKHZTlGVMC9eoEjO",
+    "name": "The Most Beautiful Thing",
     "artists": [
      "Bruno Major"
     ],
@@ -440,349 +81,738 @@
     "year": "2020",
     "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
     "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/1NPW2NXMFicYNlIEoQRrht",
-    "duration_ms": 220546,
+    "url": "https://open.spotify.com/track/07koEqsKHZTlGVMC9eoEjO",
+    "duration_ms": 235426,
     "popularity": null,
-    "rank": 28
+    "rank": 5
    },
    {
-    "id": "1Opm3qjEaZYtZtzLhVI96D",
-    "name": "Pukaroge",
+    "id": "13HuDCFPrq64d1BjRFsERc",
+    "name": "Womaniya - From \"Saand Ki Aankh\"",
     "artists": [
-     "Twin Strings"
+     "Vishal Mishra",
+     "Raj Shekhar",
+     "Vishal Dadlani"
     ],
-    "album": "Pukaroge",
-    "year": "2022",
-    "art": "https://i.scdn.co/image/ab67616d0000b27396a1b6606b2e049a72425b41",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485196a1b6606b2e049a72425b41",
-    "url": "https://open.spotify.com/track/1Opm3qjEaZYtZtzLhVI96D",
-    "duration_ms": 237400,
-    "popularity": null,
-    "rank": 29
-   },
-   {
-    "id": "1ZiReD9pPTttQWwSoYqdyH",
-    "name": "Aankhon Se Batana",
-    "artists": [
-     "Dikshant"
-    ],
-    "album": "Aankhon Se Batana",
-    "year": "2022",
-    "art": "https://i.scdn.co/image/ab67616d0000b27316fc8a384ed52ccb50d3b782",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485116fc8a384ed52ccb50d3b782",
-    "url": "https://open.spotify.com/track/1ZiReD9pPTttQWwSoYqdyH",
-    "duration_ms": 221271,
-    "popularity": null,
-    "rank": 30
-   },
-   {
-    "id": "1mhBPosKQsDnyMtJRCVkDf",
-    "name": "Beautiful Day",
-    "artists": [
-     "Aarya"
-    ],
-    "album": "Beautiful Day",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273a37382d654047077d93c6aab",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851a37382d654047077d93c6aab",
-    "url": "https://open.spotify.com/track/1mhBPosKQsDnyMtJRCVkDf",
-    "duration_ms": 216275,
-    "popularity": null,
-    "rank": 31
-   },
-   {
-    "id": "1sbW5E7w8tnqpYk0Frx8QG",
-    "name": "Maahi Ve",
-    "artists": [
-     "A.R. Rahman"
-    ],
-    "album": "Highway",
-    "year": "2014",
-    "art": "https://i.scdn.co/image/ab67616d0000b2731f4e9ecaf6913e207810093f",
-    "art_small": "https://i.scdn.co/image/ab67616d000048511f4e9ecaf6913e207810093f",
-    "url": "https://open.spotify.com/track/1sbW5E7w8tnqpYk0Frx8QG",
-    "duration_ms": 240784,
-    "popularity": null,
-    "rank": 32
-   },
-   {
-    "id": "2Fv2injs4qAm8mJBGaxVKU",
-    "name": "Tujhe Kitna Chahne Lage (From \"Kabir Singh\")",
-    "artists": [
-     "Arijit Singh",
-     "Mithoon"
-    ],
-    "album": "Tujhe Kitna Chahne Lage (From \"Kabir Singh\")",
+    "album": "Saand Ki Aankh (Original Motion Picture Soundtrack)",
     "year": "2019",
-    "art": "https://i.scdn.co/image/ab67616d0000b273ba03ff79dad25f7c3542382f",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851ba03ff79dad25f7c3542382f",
-    "url": "https://open.spotify.com/track/2Fv2injs4qAm8mJBGaxVKU",
-    "duration_ms": 284779,
+    "art": "https://i.scdn.co/image/ab67616d0000b273a022526cc48095da32544b65",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851a022526cc48095da32544b65",
+    "url": "https://open.spotify.com/track/13HuDCFPrq64d1BjRFsERc",
+    "duration_ms": 234843,
     "popularity": null,
-    "rank": 33
+    "rank": 6
    },
    {
-    "id": "2LImI2IrN4Xwe3BLnMPddU",
-    "name": "Udta Teer - Title Track (From \"Udta Teer\")",
+    "id": "1lORkxEMmsCZqhoxcmk3A3",
+    "name": "Nothing",
+    "artists": [
+     "Bruno Major"
+    ],
+    "album": "To Let A Good Thing Die",
+    "year": "2020",
+    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
+    "url": "https://open.spotify.com/track/1lORkxEMmsCZqhoxcmk3A3",
+    "duration_ms": 162797,
+    "popularity": null,
+    "rank": 7
+   },
+   {
+    "id": "1pe3pdvE40g0xXYwoMKIFi",
+    "name": "Ziddi Dil",
+    "artists": [
+     "Vishal Dadlani",
+     "Gioconda Vessichelli",
+     "Prashant Ingole"
+    ],
+    "album": "Bollywood Baddie ERA",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273ed388559c1ad767e55a766c0",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851ed388559c1ad767e55a766c0",
+    "url": "https://open.spotify.com/track/1pe3pdvE40g0xXYwoMKIFi",
+    "duration_ms": 286093,
+    "popularity": null,
+    "rank": 8
+   },
+   {
+    "id": "47ZCCeeC5PaMYN4meEAz44",
+    "name": "Dhaakad",
+    "artists": [
+     "Raftaar",
+     "Pritam"
+    ],
+    "album": "Dangal (Original Motion Picture Soundtrack)",
+    "year": "2016",
+    "art": "https://i.scdn.co/image/ab67616d0000b2730d4c0c61f40c3f95723ad60c",
+    "art_small": "https://i.scdn.co/image/ab67616d000048510d4c0c61f40c3f95723ad60c",
+    "url": "https://open.spotify.com/track/47ZCCeeC5PaMYN4meEAz44",
+    "duration_ms": 176603,
+    "popularity": null,
+    "rank": 9
+   },
+   {
+    "id": "61bsh3Sb0WL2vJktMu8Bly",
+    "name": "Dhak Dhak - Title Track (Re Banjara) - From \"Dhak Dhak\"",
+    "artists": [
+     "Jatinder Singh",
+     "Sunidhi Chauhan"
+    ],
+    "album": "Dhak Dhak - Title Track (Re Banjara) [From \"Dhak Dhak\"]",
+    "year": "2023",
+    "art": "https://i.scdn.co/image/ab67616d0000b273403c49a00562b799869f5b3a",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851403c49a00562b799869f5b3a",
+    "url": "https://open.spotify.com/track/61bsh3Sb0WL2vJktMu8Bly",
+    "duration_ms": 233300,
+    "popularity": null,
+    "rank": 10
+   },
+   {
+    "id": "0ChSOpsQRxbRkQJ6vD4HF1",
+    "name": "Ghar",
+    "artists": [
+     "Adarsh Rao",
+     "Aashita",
+     "Anuraag"
+    ],
+    "album": "Ghar",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273677cf2ec7246aa69bb278ddb",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851677cf2ec7246aa69bb278ddb",
+    "url": "https://open.spotify.com/track/0ChSOpsQRxbRkQJ6vD4HF1",
+    "duration_ms": 260383,
+    "popularity": null,
+    "rank": 11
+   },
+   {
+    "id": "5MCbGWnNLLjoHpbDO3BOgi",
+    "name": "Gehra Hua",
+    "artists": [
+     "Shashwat Sachdev",
+     "Arijit Singh",
+     "Irshad Kamil",
+     "Armaan Khan"
+    ],
+    "album": "Dhurandhar",
+    "year": "2025",
+    "art": "https://i.scdn.co/image/ab67616d0000b273ce21daa535d4c25bdbde68e7",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851ce21daa535d4c25bdbde68e7",
+    "url": "https://open.spotify.com/track/5MCbGWnNLLjoHpbDO3BOgi",
+    "duration_ms": 362400,
+    "popularity": null,
+    "rank": 12
+   },
+   {
+    "id": "6ZvNZBqOwyOF2vPPqFG2KS",
+    "name": "Aahatein",
+    "artists": [
+     "Agnee",
+     "Mohan Kannan",
+     "Koco"
+    ],
+    "album": "Aahatein",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2737365cbb00c9693522360fc26",
+    "art_small": "https://i.scdn.co/image/ab67616d000048517365cbb00c9693522360fc26",
+    "url": "https://open.spotify.com/track/6ZvNZBqOwyOF2vPPqFG2KS",
+    "duration_ms": 219182,
+    "popularity": null,
+    "rank": 13
+   },
+   {
+    "id": "7CLYyEz0QhDevkWyJ33MhW",
+    "name": "Isharey",
+    "artists": [
+     "AtharvaMusic",
+     "Shubham J"
+    ],
+    "album": "Isharey",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273e676aa8e4a1da4ca02c04549",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851e676aa8e4a1da4ca02c04549",
+    "url": "https://open.spotify.com/track/7CLYyEz0QhDevkWyJ33MhW",
+    "duration_ms": 152232,
+    "popularity": null,
+    "rank": 14
+   },
+   {
+    "id": "0tW2gwaRzFQQrgr2UCO56G",
+    "name": "Alfaaz",
+    "artists": [
+     "Hamza Malik",
+     "Zain Zohaib"
+    ],
+    "album": "Alfaaz",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2736e9e64025043feb3999aa13b",
+    "art_small": "https://i.scdn.co/image/ab67616d000048516e9e64025043feb3999aa13b",
+    "url": "https://open.spotify.com/track/0tW2gwaRzFQQrgr2UCO56G",
+    "duration_ms": 184373,
+    "popularity": null,
+    "rank": 15
+   },
+   {
+    "id": "04vlWhJFQtQ5mVrAm7T4zp",
+    "name": "Ye Waadiyan",
+    "artists": [
+     "Navjot Ahuja"
+    ],
+    "album": "Ye Waadiyan",
+    "year": "2024",
+    "art": "https://i.scdn.co/image/ab67616d0000b27330933127d8f735496b981aef",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485130933127d8f735496b981aef",
+    "url": "https://open.spotify.com/track/04vlWhJFQtQ5mVrAm7T4zp",
+    "duration_ms": 170909,
+    "popularity": null,
+    "rank": 16
+   },
+   {
+    "id": "0GzQK4FVIsK9kuMuIjt49a",
+    "name": "Jaane Kis Mod Pe",
+    "artists": [
+     "Rochak Kohli",
+     "Darshan Raval",
+     "Shreya Jain",
+     "Gurpreet Saini"
+    ],
+    "album": "Pehla Pyaar Doosri Baar",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b27300cd70f6060809f01eacc744",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485100cd70f6060809f01eacc744",
+    "url": "https://open.spotify.com/track/0GzQK4FVIsK9kuMuIjt49a",
+    "duration_ms": 250021,
+    "popularity": null,
+    "rank": 17
+   },
+   {
+    "id": "0IL8EWOZztmfiCnvlhP9tM",
+    "name": "Hanju (From \"Dar-E-Nijaat\")",
+    "artists": [
+     "Osaf Fateh Ali Khan"
+    ],
+    "album": "Hanju (From \"Dar-E-Nijaat\")",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273ca36862cc710154a681aa8c6",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851ca36862cc710154a681aa8c6",
+    "url": "https://open.spotify.com/track/0IL8EWOZztmfiCnvlhP9tM",
+    "duration_ms": 68888,
+    "popularity": null,
+    "rank": 18
+   },
+   {
+    "id": "0NXnuTqFQHDsbEIoKIAVCN",
+    "name": "Tere Bina Na Guzara E",
+    "artists": [
+     "Josh Brar"
+    ],
+    "album": "Tere Bina Na Guzara E",
+    "year": "2024",
+    "art": "https://i.scdn.co/image/ab67616d0000b2739d0ac7f9f66ebbc9d7dd9842",
+    "art_small": "https://i.scdn.co/image/ab67616d000048519d0ac7f9f66ebbc9d7dd9842",
+    "url": "https://open.spotify.com/track/0NXnuTqFQHDsbEIoKIAVCN",
+    "duration_ms": 220800,
+    "popularity": null,
+    "rank": 19
+   },
+   {
+    "id": "0dnsJ8W8k4ncYstIsrz5pY",
+    "name": "sun saawariya",
+    "artists": [
+     "Accha Insaan",
+     "AtharvaMusic",
+     "Yaani Karnawat"
+    ],
+    "album": "sun saawariya",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273eb9812989e6d533217625f2d",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851eb9812989e6d533217625f2d",
+    "url": "https://open.spotify.com/track/0dnsJ8W8k4ncYstIsrz5pY",
+    "duration_ms": 159600,
+    "popularity": null,
+    "rank": 20
+   },
+   {
+    "id": "0iAV4HUaAXBZ4U1EBNVM94",
+    "name": "I Met Her Again",
+    "artists": [
+     "Maan Panu",
+     "tav"
+    ],
+    "album": "I Met Her Again",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273c3a744342451ed196bd93073",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851c3a744342451ed196bd93073",
+    "url": "https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94",
+    "duration_ms": 216176,
+    "popularity": null,
+    "rank": 21
+   },
+   {
+    "id": "0ny1jaCM7x9NO9RqJBclms",
+    "name": "Darmiyaan - Unplugged",
+    "artists": [
+     "Raghav Kaushik",
+     "Rekha Bhardwaj",
+     "Amrita Saluja"
+    ],
+    "album": "Musafir Cafe - Unplugged (Songs from the Netflix Series)",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b27396754c94370aa1cbf228fbab",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485196754c94370aa1cbf228fbab",
+    "url": "https://open.spotify.com/track/0ny1jaCM7x9NO9RqJBclms",
+    "duration_ms": 301083,
+    "popularity": null,
+    "rank": 22
+   },
+   {
+    "id": "0rk2X5TAhraBC5aCIXK2Rq",
+    "name": "Samjhawan",
+    "artists": [
+     "Jawad Ahmad",
+     "Shaarib Toshi",
+     "Arijit Singh",
+     "Shreya Ghoshal"
+    ],
+    "album": "Samjhawan",
+    "year": "2014",
+    "art": "https://i.scdn.co/image/ab67616d0000b2738a7ae7092464f6685355dc3c",
+    "art_small": "https://i.scdn.co/image/ab67616d000048518a7ae7092464f6685355dc3c",
+    "url": "https://open.spotify.com/track/0rk2X5TAhraBC5aCIXK2Rq",
+    "duration_ms": 269184,
+    "popularity": null,
+    "rank": 23
+   },
+   {
+    "id": "1m6Imfd0czoOn0j2viX3S3",
+    "name": "⁠Vaari Varsi",
+    "artists": [
+     "Kunal Rawal",
+     "Akshay & IP",
+     "IP Singh"
+    ],
+    "album": "Sehra",
+    "year": "2024",
+    "art": "https://i.scdn.co/image/ab67616d0000b273c3eb359e7a7149d8205ba21f",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851c3eb359e7a7149d8205ba21f",
+    "url": "https://open.spotify.com/track/1m6Imfd0czoOn0j2viX3S3",
+    "duration_ms": 182419,
+    "popularity": null,
+    "rank": 24
+   },
+   {
+    "id": "2C6CJGFLbisteRuY6Plb7b",
+    "name": "Ve Haaniyaan",
+    "artists": [
+     "Danny",
+     "Avvy Sra",
+     "Sagar"
+    ],
+    "album": "Ve Haaniyaan",
+    "year": "2024",
+    "art": "https://i.scdn.co/image/ab67616d0000b273e6294a607fd865df30585b4e",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851e6294a607fd865df30585b4e",
+    "url": "https://open.spotify.com/track/2C6CJGFLbisteRuY6Plb7b",
+    "duration_ms": 240000,
+    "popularity": null,
+    "rank": 25
+   },
+   {
+    "id": "2chmRmAiEmWcBfEmD0b5DA",
+    "name": "Jahaan",
+    "artists": [
+     "Lost Stories",
+     "JAI DHIR"
+    ],
+    "album": "Marigold Soundsystem II",
+    "year": "2025",
+    "art": "https://i.scdn.co/image/ab67616d0000b273d685344464dc82ddd17814a2",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851d685344464dc82ddd17814a2",
+    "url": "https://open.spotify.com/track/2chmRmAiEmWcBfEmD0b5DA",
+    "duration_ms": 206181,
+    "popularity": null,
+    "rank": 26
+   },
+   {
+    "id": "2g20aO38HBLIpg6NbCrjE3",
+    "name": "Tu Mil Jaaye (From \"KING\")",
     "artists": [
      "Sachin-Jigar",
-     "Raghav Chaitanya",
-     "Simran Choudhary",
+     "Ed Sheeran",
+     "Arijit Singh",
+     "Kumaar",
+     "Madhubanti Bagchi"
+    ],
+    "album": "Tu Mil Jaaye (From \"KING\")",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273990efdecfa312b16d78d96f1",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851990efdecfa312b16d78d96f1",
+    "url": "https://open.spotify.com/track/2g20aO38HBLIpg6NbCrjE3",
+    "duration_ms": 315000,
+    "popularity": null,
+    "rank": 27
+   },
+   {
+    "id": "2oxJR1QaLRhLMDVZGhf2y2",
+    "name": "Chann (Ranjha Jogiya [From \"Udta Teer\"])",
+    "artists": [
+     "Sachin-Jigar",
+     "Arijit Singh",
      "Amitabh Bhattacharya"
     ],
     "album": "Udta Teer (Original Motion Picture Soundtrack)",
     "year": "2026",
     "art": "https://i.scdn.co/image/ab67616d0000b273765858150b49389c64064f2c",
     "art_small": "https://i.scdn.co/image/ab67616d00004851765858150b49389c64064f2c",
-    "url": "https://open.spotify.com/track/2LImI2IrN4Xwe3BLnMPddU",
-    "duration_ms": 156850,
+    "url": "https://open.spotify.com/track/2oxJR1QaLRhLMDVZGhf2y2",
+    "duration_ms": 217764,
+    "popularity": null,
+    "rank": 28
+   },
+   {
+    "id": "3afNMElBBtkRPyR79DMyMJ",
+    "name": "Yeh Duniya",
+    "artists": [
+     "Curtain Blue"
+    ],
+    "album": "Yeh Duniya",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2734cdba4f2b1e459e5847f5a8d",
+    "art_small": "https://i.scdn.co/image/ab67616d000048514cdba4f2b1e459e5847f5a8d",
+    "url": "https://open.spotify.com/track/3afNMElBBtkRPyR79DMyMJ",
+    "duration_ms": 155363,
+    "popularity": null,
+    "rank": 29
+   },
+   {
+    "id": "3dcSec3fFteTR6QlQ194aI",
+    "name": "Vaaroon Forever - From “Mirzapur The Movie”",
+    "artists": [
+     "Anand Bhaskar",
+     "Romy",
+     "Shreya Ghoshal",
+     "Ginny Diwan"
+    ],
+    "album": "Mirzapur The Movie (Original Motion Picture Soundtrack)",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2732f047c3f92ed7759f7b73bfa",
+    "art_small": "https://i.scdn.co/image/ab67616d000048512f047c3f92ed7759f7b73bfa",
+    "url": "https://open.spotify.com/track/3dcSec3fFteTR6QlQ194aI",
+    "duration_ms": 252400,
+    "popularity": null,
+    "rank": 30
+   },
+   {
+    "id": "3gixnmepHSsyAuho34rprN",
+    "name": "Khat",
+    "artists": [
+     "Navjot Ahuja"
+    ],
+    "album": "Khat",
+    "year": "2025",
+    "art": "https://i.scdn.co/image/ab67616d0000b273d421c37d9cf4bbee71844c24",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851d421c37d9cf4bbee71844c24",
+    "url": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN",
+    "duration_ms": 296222,
+    "popularity": null,
+    "rank": 31
+   },
+   {
+    "id": "3hMdtLDIwu5ixAsLKIKaeY",
+    "name": "Tere Liye",
+    "artists": [
+     "Karneast"
+    ],
+    "album": "Tere Liye",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273c978b4bdf1c0a0b447a8c8ff",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851c978b4bdf1c0a0b447a8c8ff",
+    "url": "https://open.spotify.com/track/3hMdtLDIwu5ixAsLKIKaeY",
+    "duration_ms": 213333,
+    "popularity": null,
+    "rank": 32
+   },
+   {
+    "id": "4r4oQiB8CEOqeGugFAC0qJ",
+    "name": "Mile Jo Sukoon",
+    "artists": [
+     "KhoslaRaghu"
+    ],
+    "album": "Mile Jo Sukoon",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2737ba1279a84a832061e62d1c8",
+    "art_small": "https://i.scdn.co/image/ab67616d000048517ba1279a84a832061e62d1c8",
+    "url": "https://open.spotify.com/track/4r4oQiB8CEOqeGugFAC0qJ",
+    "duration_ms": 256000,
+    "popularity": null,
+    "rank": 33
+   },
+   {
+    "id": "50EDY0zGZteoBy3hORXSba",
+    "name": "Tere Paas Main - Female Version (From \"Main Vaapas Aaunga\")",
+    "artists": [
+     "A.R. Rahman",
+     "Irshad Kamil",
+     "Deepali Sahay"
+    ],
+    "album": "Main Vaapas Aaunga (Original Motion Picture Soundtrack)",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2735ae699c44f1026890868db68",
+    "art_small": "https://i.scdn.co/image/ab67616d000048515ae699c44f1026890868db68",
+    "url": "https://open.spotify.com/track/50EDY0zGZteoBy3hORXSba",
+    "duration_ms": 244647,
     "popularity": null,
     "rank": 34
    },
    {
-    "id": "2U2HYuJJfD9WpnJmqg5SDG",
-    "name": "Tapestry",
+    "id": "50N55VTSyLiGupY8q0n0QO",
+    "name": "Jaan Ho Meri",
     "artists": [
-     "Bruno Major"
+     "The Realfreedom"
     ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/2U2HYuJJfD9WpnJmqg5SDG",
-    "duration_ms": 195562,
+    "album": "Jaan Ho Meri",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b27346a8b70d440a16cdc70e3c76",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485146a8b70d440a16cdc70e3c76",
+    "url": "https://open.spotify.com/track/50N55VTSyLiGupY8q0n0QO",
+    "duration_ms": 153255,
     "popularity": null,
     "rank": 35
    },
    {
-    "id": "2cMXkKgX98UFjk4lTwVWoo",
-    "name": "Ocean",
+    "id": "59k0VPRjNwVg6P9HVHMW2N",
+    "name": "Mileya Mileya",
     "artists": [
-     "Anuv Jain"
+     "Sachin-Jigar",
+     "Rekha Bhardwaj",
+     "Jigar Saraiya",
+     "Priya Andrews"
     ],
-    "album": "Ocean",
-    "year": "2018",
-    "art": "https://i.scdn.co/image/ab67616d0000b273702f7ba36ad382c93a733e1b",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851702f7ba36ad382c93a733e1b",
-    "url": "https://open.spotify.com/track/2cMXkKgX98UFjk4lTwVWoo",
-    "duration_ms": 252624,
+    "album": "Happy Ending (Original Motion Picture Soundtrack)",
+    "year": "2014",
+    "art": "https://i.scdn.co/image/ab67616d0000b27327645f4be53466f0a62a6b3e",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485127645f4be53466f0a62a6b3e",
+    "url": "https://open.spotify.com/track/59k0VPRjNwVg6P9HVHMW2N",
+    "duration_ms": 266279,
     "popularity": null,
     "rank": 36
    },
    {
-    "id": "2qiDXgq5fL1FetkhX5xi9L",
-    "name": "Regent's Park",
+    "id": "5IYQvjkwZyHkoSis69fOrj",
+    "name": "Zikar",
     "artists": [
-     "Bruno Major"
+     "Rito Riba",
+     "Saaheal"
     ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/2qiDXgq5fL1FetkhX5xi9L",
-    "duration_ms": 177413,
+    "album": "Dilfek",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b27385a09efa7b28fd0715932d1d",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485185a09efa7b28fd0715932d1d",
+    "url": "https://open.spotify.com/track/5IYQvjkwZyHkoSis69fOrj",
+    "duration_ms": 200704,
     "popularity": null,
     "rank": 37
    },
    {
-    "id": "30yySOIXHZYx94sLAySy2j",
-    "name": "Dil Se Re",
+    "id": "5PhWZDWInfxjrNLotWYMtt",
+    "name": "Karam Farma De",
     "artists": [
-     "A.R. Rahman",
-     "Anuradha",
-     "Chandralekha Annupamaa"
+     "Kumaar",
+     "Amit Trivedi",
+     "Shahid Mallya"
     ],
-    "album": "Dil Se (Original Motion Picture Soundtrack)",
-    "year": "1998",
-    "art": "https://i.scdn.co/image/ab67616d0000b2734e2aa94e199e50bc8e10646f",
-    "art_small": "https://i.scdn.co/image/ab67616d000048514e2aa94e199e50bc8e10646f",
-    "url": "https://open.spotify.com/track/30yySOIXHZYx94sLAySy2j",
-    "duration_ms": 405706,
+    "album": "Meethe Mein Kya Hai",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273baf03dd243bfed05de4fd701",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851baf03dd243bfed05de4fd701",
+    "url": "https://open.spotify.com/track/5PhWZDWInfxjrNLotWYMtt",
+    "duration_ms": 259333,
     "popularity": null,
     "rank": 38
    },
    {
-    "id": "362bnKhXyDy78eqsapbGAF",
-    "name": "Figment Of My Mind",
+    "id": "5pkBdzFwC3sAfOvxIvmhL1",
+    "name": "Ae Ajnabee | Coke Studio Bharat",
     "artists": [
-     "Bruno Major"
+     "Aditya Rikhari",
+     "Ravator",
+     "Kutle Khan"
     ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/362bnKhXyDy78eqsapbGAF",
-    "duration_ms": 215866,
+    "album": "Ae Ajnabee | Coke Studio Bharat",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b27365e02873dfdb2207d96235fd",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485165e02873dfdb2207d96235fd",
+    "url": "https://open.spotify.com/track/5pkBdzFwC3sAfOvxIvmhL1",
+    "duration_ms": 259636,
     "popularity": null,
     "rank": 39
    },
    {
-    "id": "37AGZMVr5V8mEMcCmGHroZ",
-    "name": "Saiyyan",
+    "id": "5thVzD79BxlDTYy0LfHzvu",
+    "name": "Zaroor",
     "artists": [
-     "Kailash Kher",
-     "Paresh Kamath",
-     "Naresh Kamath"
+     "Aparshakti Khurana",
+     "Savi Kahlon"
     ],
-    "album": "Jhoomo Re",
-    "year": "2007",
-    "art": "https://i.scdn.co/image/ab67616d0000b273ac349106e3b70f1a0c40886c",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851ac349106e3b70f1a0c40886c",
-    "url": "https://open.spotify.com/track/37AGZMVr5V8mEMcCmGHroZ",
-    "duration_ms": 344680,
+    "album": "Zaroor",
+    "year": "2024",
+    "art": "https://i.scdn.co/image/ab67616d0000b273237d1d1fd586f53a9f6b20aa",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851237d1d1fd586f53a9f6b20aa",
+    "url": "https://open.spotify.com/track/5thVzD79BxlDTYy0LfHzvu",
+    "duration_ms": 175448,
     "popularity": null,
     "rank": 40
    },
    {
-    "id": "3JpgL5TzK5mqcwjPUKlF54",
-    "name": "Halka Halka Saroor",
+    "id": "6zKfCYrWM2XrfNLWuG4AKZ",
+    "name": "Man Chala",
     "artists": [
-     "Nusrat Fateh Ali Khan"
+     "Saahel"
     ],
-    "album": "Ustad Nusrat Fateh Ali Khan",
-    "year": "2018",
-    "art": "https://i.scdn.co/image/ab67616d0000b273f69574a38304e0eee606172c",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851f69574a38304e0eee606172c",
-    "url": "https://open.spotify.com/track/3JpgL5TzK5mqcwjPUKlF54",
-    "duration_ms": 434594,
+    "album": "Man Chala",
+    "year": "2025",
+    "art": "https://i.scdn.co/image/ab67616d0000b273398a6d0e6cf4ce7bb92c4399",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851398a6d0e6cf4ce7bb92c4399",
+    "url": "https://open.spotify.com/track/6zKfCYrWM2XrfNLWuG4AKZ",
+    "duration_ms": 179203,
     "popularity": null,
     "rank": 41
    },
    {
-    "id": "3LWvtwgEIzC1wdHiUBoG1v",
-    "name": "Breathless - Shankar Mahadevan",
+    "id": "7JL4g6e5EjJH8j1iSyyGYv",
+    "name": "hai pyaar kya?",
     "artists": [
-     "Shankar Mahadevan"
+     "ANJANA",
+     "Harry Arora",
+     "Swarup Chattopadhyay"
     ],
-    "album": "Breathless",
-    "year": "1998",
-    "art": "https://i.scdn.co/image/ab67616d0000b273c45f8ae0957ab4b8c45dd4fc",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851c45f8ae0957ab4b8c45dd4fc",
-    "url": "https://open.spotify.com/track/3LWvtwgEIzC1wdHiUBoG1v",
-    "duration_ms": 177960,
+    "album": "hai pyaar kya?",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2730dee68f87db79a7ba3af33e2",
+    "art_small": "https://i.scdn.co/image/ab67616d000048510dee68f87db79a7ba3af33e2",
+    "url": "https://open.spotify.com/track/7JL4g6e5EjJH8j1iSyyGYv",
+    "duration_ms": 208125,
     "popularity": null,
     "rank": 42
    },
    {
-    "id": "3QaflNCgYdF2fZKIK1QGjF",
-    "name": "Madhubala",
+    "id": "7JUzCgsYHtXZeUffhUxeIn",
+    "name": "Tanha Main",
     "artists": [
-     "Amit Trivedi"
+     "AMAN"
     ],
-    "album": "Songs of Love",
-    "year": "2021",
-    "art": "https://i.scdn.co/image/ab67616d0000b2730192dc75962c07ea1f6d1112",
-    "art_small": "https://i.scdn.co/image/ab67616d000048510192dc75962c07ea1f6d1112",
-    "url": "https://open.spotify.com/track/3QaflNCgYdF2fZKIK1QGjF",
-    "duration_ms": 243333,
+    "album": "Tanha Main",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b2737cf4d134cffa97c01890c0f5",
+    "art_small": "https://i.scdn.co/image/ab67616d000048517cf4d134cffa97c01890c0f5",
+    "url": "https://open.spotify.com/track/7JUzCgsYHtXZeUffhUxeIn",
+    "duration_ms": 209947,
     "popularity": null,
     "rank": 43
    },
    {
-    "id": "3iI7E4AxiTf0Pmb7oWSjR0",
-    "name": "Old Fashioned",
+    "id": "7qkxyDKLcLSHW1j5Of4x8g",
+    "name": "Sunehra",
     "artists": [
-     "Bruno Major"
+     "Lost Stories",
+     "JAI DHIR"
     ],
-    "album": "To Let A Good Thing Die",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-    "url": "https://open.spotify.com/track/3iI7E4AxiTf0Pmb7oWSjR0",
-    "duration_ms": 199903,
+    "album": "Marigold Soundsystem II",
+    "year": "2025",
+    "art": "https://i.scdn.co/image/ab67616d0000b273d685344464dc82ddd17814a2",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851d685344464dc82ddd17814a2",
+    "url": "https://open.spotify.com/track/7qkxyDKLcLSHW1j5Of4x8g",
+    "duration_ms": 144600,
     "popularity": null,
     "rank": 44
    },
    {
-    "id": "3kuxr8U3QynLzyW82p5hYR",
-    "name": "Aas Paas Khuda",
+    "id": "06qVuHcsPmojVPO2wbLiDk",
+    "name": "Alvida Alvida (From \"Dar-E-Nijaat\")",
     "artists": [
-     "Vishal-Shekhar",
-     "Rahat Fateh Ali Khan"
+     "Nabeel Shaukat Ali"
     ],
-    "album": "Anjaana Anjaani",
-    "year": "2010",
-    "art": "https://i.scdn.co/image/ab67616d0000b2731da0a37c5bad81580d49ef05",
-    "art_small": "https://i.scdn.co/image/ab67616d000048511da0a37c5bad81580d49ef05",
-    "url": "https://open.spotify.com/track/3kuxr8U3QynLzyW82p5hYR",
-    "duration_ms": 319115,
+    "album": "Alvida Alvida (From \"Dar-E-Nijaat\")",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273948477fdc7f2904468cf2528",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851948477fdc7f2904468cf2528",
+    "url": "https://open.spotify.com/track/06qVuHcsPmojVPO2wbLiDk",
+    "duration_ms": 323333,
     "popularity": null,
     "rank": 45
    },
    {
-    "id": "3zSSCPpLZ5Oc8nelhhGjKz",
-    "name": "Tu hai kahan",
+    "id": "0eK2HYwYcf2zlAS1TPXmqp",
+    "name": "Kaun Mahadev",
     "artists": [
-     "AUR"
+     "Raanjha",
+     "Lucky"
     ],
-    "album": "Tu hai kahan",
-    "year": "2023",
-    "art": "https://i.scdn.co/image/ab67616d0000b2736b328f3c847bee898e384488",
-    "art_small": "https://i.scdn.co/image/ab67616d000048516b328f3c847bee898e384488",
-    "url": "https://open.spotify.com/track/3zSSCPpLZ5Oc8nelhhGjKz",
-    "duration_ms": 263184,
+    "album": "Kaun Mahadev",
+    "year": "2024",
+    "art": "https://i.scdn.co/image/ab67616d0000b27303f342d2f455c39205f99ea8",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485103f342d2f455c39205f99ea8",
+    "url": "https://open.spotify.com/track/0eK2HYwYcf2zlAS1TPXmqp",
+    "duration_ms": 244173,
     "popularity": null,
     "rank": 46
    },
    {
-    "id": "4CGBTtlrjZj7ydpV52cgB4",
-    "name": "Maula Mere Maula",
+    "id": "0eLtIxPRNJfsmehITZ1qaJ",
+    "name": "Sahiba",
     "artists": [
-     "Roop Kumar Rathod",
-     "Sayeed Quadri"
+     "Aditya Rikhari"
     ],
-    "album": "Anwar",
-    "year": "2007",
-    "art": "https://i.scdn.co/image/ab67616d0000b27306b537ea166d7b3f3050241c",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485106b537ea166d7b3f3050241c",
-    "url": "https://open.spotify.com/track/4CGBTtlrjZj7ydpV52cgB4",
-    "duration_ms": 364329,
+    "album": "Sahiba",
+    "year": "2023",
+    "art": "https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7",
+    "art_small": "https://i.scdn.co/image/ab67616d000048510a47bbe7141fdfe0eb2cdba7",
+    "url": "https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ",
+    "duration_ms": 190098,
     "popularity": null,
     "rank": 47
    },
    {
-    "id": "4PuMLJPJ4YftrUtYQYn8Zd",
-    "name": "Heartquake (Aftershocks)",
+    "id": "0ggQdlRI6ptZ4U10ZIA5zm",
+    "name": "Dar Ba Dar (From \"Dar-E-Nijaat\")",
     "artists": [
-     "Papon",
-     "SlowCheeta"
+     "Sajjad Fateh Ali"
     ],
-    "album": "Karwaan",
-    "year": "2018",
-    "art": "https://i.scdn.co/image/ab67616d0000b273f07f0455c6cc38f14105acfb",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851f07f0455c6cc38f14105acfb",
-    "url": "https://open.spotify.com/track/4PuMLJPJ4YftrUtYQYn8Zd",
-    "duration_ms": 235457,
+    "album": "Dar Ba Dar (From \"Dar-E-Nijaat\")",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b27373e1573be494edb8dee2ca76",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485173e1573be494edb8dee2ca76",
+    "url": "https://open.spotify.com/track/0ggQdlRI6ptZ4U10ZIA5zm",
+    "duration_ms": 68888,
     "popularity": null,
     "rank": 48
    },
    {
-    "id": "4R1ZD7wYeEPPv8d4I4l1jn",
-    "name": "Pinstripe",
+    "id": "0mwAlZqPUWpZJIut93y40W",
+    "name": "Mann Mera",
     "artists": [
-     "Chezka"
+     "Gajendra Verma"
     ],
-    "album": "What the Body Remembers",
-    "year": "2026",
-    "art": "https://i.scdn.co/image/ab67616d0000b2735eccceb7a26a5c4afb9f7906",
-    "art_small": "https://i.scdn.co/image/ab67616d000048515eccceb7a26a5c4afb9f7906",
-    "url": "https://open.spotify.com/track/4R1ZD7wYeEPPv8d4I4l1jn",
-    "duration_ms": 184015,
+    "album": "Table No. 21 (Original Motion Picture Soundtrack)",
+    "year": "2013",
+    "art": "https://i.scdn.co/image/ab67616d0000b273f2d0db770d8cd316f760a2f2",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851f2d0db770d8cd316f760a2f2",
+    "url": "https://open.spotify.com/track/0mwAlZqPUWpZJIut93y40W",
+    "duration_ms": 200120,
     "popularity": null,
     "rank": 49
    },
    {
-    "id": "4hLShJ4RCa2KhqVHD7MRDn",
-    "name": "Main Koi Aisa Geet Gaoon (From \"Yes Boss\")",
+    "id": "1bMkimTb47umgNP6xCi4A1",
+    "name": "Arz Kiya Hai | Coke Studio Bharat",
     "artists": [
-     "Abhijeet"
+     "Anuv Jain"
     ],
-    "album": "Sensational Duets (Abhijeet & Alka Yagnik)",
-    "year": "2016",
-    "art": "https://i.scdn.co/image/ab67616d0000b273e502f2e2b6e5560e2f67208c",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851e502f2e2b6e5560e2f67208c",
-    "url": "https://open.spotify.com/track/4hLShJ4RCa2KhqVHD7MRDn",
-    "duration_ms": 304990,
+    "album": "Arz Kiya Hai | Coke Studio Bharat",
+    "year": "2025",
+    "art": "https://i.scdn.co/image/ab67616d0000b27325fa2d19b2363a9520a34409",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485125fa2d19b2363a9520a34409",
+    "url": "https://open.spotify.com/track/1bMkimTb47umgNP6xCi4A1",
+    "duration_ms": 294500,
     "popularity": null,
     "rank": 50
    }
@@ -841,21 +871,6 @@
     "rank": 3
    },
    {
-    "id": "0RsH8g8DxdYZgdGcod5I36",
-    "name": "Bairan",
-    "artists": [
-     "Banjaare"
-    ],
-    "album": "Bairan",
-    "year": "2026",
-    "art": "https://i.scdn.co/image/ab67616d0000b273cdce9a38222807fa703b4396",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851cdce9a38222807fa703b4396",
-    "url": "https://open.spotify.com/track/0RsH8g8DxdYZgdGcod5I36",
-    "duration_ms": 150857,
-    "popularity": null,
-    "rank": 4
-   },
-   {
     "id": "3ThbiGsMJGSLOUHVxyFQQk",
     "name": "Old Soul",
     "artists": [
@@ -868,7 +883,7 @@
     "url": "https://open.spotify.com/track/3ThbiGsMJGSLOUHVxyFQQk",
     "duration_ms": 186666,
     "popularity": null,
-    "rank": 5
+    "rank": 4
    },
    {
     "id": "59k0VPRjNwVg6P9HVHMW2N",
@@ -885,6 +900,21 @@
     "art_small": "https://i.scdn.co/image/ab67616d0000485127645f4be53466f0a62a6b3e",
     "url": "https://open.spotify.com/track/59k0VPRjNwVg6P9HVHMW2N",
     "duration_ms": 266279,
+    "popularity": null,
+    "rank": 5
+   },
+   {
+    "id": "0RsH8g8DxdYZgdGcod5I36",
+    "name": "Bairan",
+    "artists": [
+     "Banjaare"
+    ],
+    "album": "Bairan",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273cdce9a38222807fa703b4396",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851cdce9a38222807fa703b4396",
+    "url": "https://open.spotify.com/track/0RsH8g8DxdYZgdGcod5I36",
+    "duration_ms": 150857,
     "popularity": null,
     "rank": 6
    },
@@ -1004,21 +1034,6 @@
     "rank": 13
    },
    {
-    "id": "1sbW5E7w8tnqpYk0Frx8QG",
-    "name": "Maahi Ve",
-    "artists": [
-     "A.R. Rahman"
-    ],
-    "album": "Highway",
-    "year": "2014",
-    "art": "https://i.scdn.co/image/ab67616d0000b2731f4e9ecaf6913e207810093f",
-    "art_small": "https://i.scdn.co/image/ab67616d000048511f4e9ecaf6913e207810093f",
-    "url": "https://open.spotify.com/track/1sbW5E7w8tnqpYk0Frx8QG",
-    "duration_ms": 240784,
-    "popularity": null,
-    "rank": 14
-   },
-   {
     "id": "4aWTPC6cuebk9zSpW1PY1Y",
     "name": "Jaan Se Guzarte Hain",
     "artists": [
@@ -1033,24 +1048,22 @@
     "url": "https://open.spotify.com/track/4aWTPC6cuebk9zSpW1PY1Y",
     "duration_ms": 332116,
     "popularity": null,
-    "rank": 15
+    "rank": 14
    },
    {
-    "id": "2OvldWM8rVnp7QCn9eCrr1",
-    "name": "Phir Le Aya Dil",
+    "id": "1sbW5E7w8tnqpYk0Frx8QG",
+    "name": "Maahi Ve",
     "artists": [
-     "Pritam",
-     "Rekha Bhardwaj",
-     "Sayeed Quadri"
+     "A.R. Rahman"
     ],
-    "album": "Barfi! (Original Motion Picture Soundtrack)",
-    "year": "2012",
-    "art": "https://i.scdn.co/image/ab67616d0000b273352f44aed6f226c6ea28b961",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851352f44aed6f226c6ea28b961",
-    "url": "https://open.spotify.com/track/2OvldWM8rVnp7QCn9eCrr1",
-    "duration_ms": 285000,
+    "album": "Highway",
+    "year": "2014",
+    "art": "https://i.scdn.co/image/ab67616d0000b2731f4e9ecaf6913e207810093f",
+    "art_small": "https://i.scdn.co/image/ab67616d000048511f4e9ecaf6913e207810093f",
+    "url": "https://open.spotify.com/track/1sbW5E7w8tnqpYk0Frx8QG",
+    "duration_ms": 240784,
     "popularity": null,
-    "rank": 16
+    "rank": 15
    },
    {
     "id": "4E5vIqszteCqguTt5CQnJf",
@@ -1068,7 +1081,42 @@
     "url": "https://open.spotify.com/track/4E5vIqszteCqguTt5CQnJf",
     "duration_ms": 233741,
     "popularity": null,
+    "rank": 16
+   },
+   {
+    "id": "0EAnqEVLCcbRj3TXa6UC0K",
+    "name": "Tuu",
+    "artists": [
+     "Harrdy Sandhu",
+     "Rony Ajnali",
+     "Gill Machhrai",
+     "MixSingh"
+    ],
+    "album": "Tuu",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b27326db11d13fafca4638ccb61f",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485126db11d13fafca4638ccb61f",
+    "url": "https://open.spotify.com/track/0EAnqEVLCcbRj3TXa6UC0K",
+    "duration_ms": 201854,
+    "popularity": null,
     "rank": 17
+   },
+   {
+    "id": "2OvldWM8rVnp7QCn9eCrr1",
+    "name": "Phir Le Aya Dil",
+    "artists": [
+     "Pritam",
+     "Rekha Bhardwaj",
+     "Sayeed Quadri"
+    ],
+    "album": "Barfi! (Original Motion Picture Soundtrack)",
+    "year": "2012",
+    "art": "https://i.scdn.co/image/ab67616d0000b273352f44aed6f226c6ea28b961",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851352f44aed6f226c6ea28b961",
+    "url": "https://open.spotify.com/track/2OvldWM8rVnp7QCn9eCrr1",
+    "duration_ms": 285000,
+    "popularity": null,
+    "rank": 18
    },
    {
     "id": "4bWS34JaQwnHVbZKoofXdw",
@@ -1085,7 +1133,7 @@
     "url": "https://open.spotify.com/track/4bWS34JaQwnHVbZKoofXdw",
     "duration_ms": 299132,
     "popularity": null,
-    "rank": 18
+    "rank": 19
    },
    {
     "id": "4xmOFjrjzD6TCoFE0CBlBV",
@@ -1104,7 +1152,7 @@
     "url": "https://open.spotify.com/track/4xmOFjrjzD6TCoFE0CBlBV",
     "duration_ms": 287102,
     "popularity": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": "4eyPvE2wxxLmjFLrUDbZoP",
@@ -1122,21 +1170,6 @@
     "art_small": "https://i.scdn.co/image/ab67616d000048515ae699c44f1026890868db68",
     "url": "https://open.spotify.com/track/4eyPvE2wxxLmjFLrUDbZoP",
     "duration_ms": 274206,
-    "popularity": null,
-    "rank": 20
-   },
-   {
-    "id": "1kcV2LJxt5v0s2cEGtEJ5i",
-    "name": "Phir Se Ud Chala",
-    "artists": [
-     "Mohit Chauhan"
-    ],
-    "album": "Rockstar",
-    "year": "2011",
-    "art": "https://i.scdn.co/image/ab67616d0000b27354e544672baa16145d67612b",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485154e544672baa16145d67612b",
-    "url": "https://open.spotify.com/track/1kcV2LJxt5v0s2cEGtEJ5i",
-    "duration_ms": 268833,
     "popularity": null,
     "rank": 21
    },
@@ -1159,7 +1192,7 @@
    },
    {
     "id": "2oxJR1QaLRhLMDVZGhf2y2",
-    "name": "Chann (From \"Udta Teer\")",
+    "name": "Chann (Ranjha Jogiya [From \"Udta Teer\"])",
     "artists": [
      "Sachin-Jigar",
      "Arijit Singh",
@@ -1173,6 +1206,21 @@
     "duration_ms": 217764,
     "popularity": null,
     "rank": 23
+   },
+   {
+    "id": "1kcV2LJxt5v0s2cEGtEJ5i",
+    "name": "Phir Se Ud Chala",
+    "artists": [
+     "Mohit Chauhan"
+    ],
+    "album": "Rockstar",
+    "year": "2011",
+    "art": "https://i.scdn.co/image/ab67616d0000b27354e544672baa16145d67612b",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485154e544672baa16145d67612b",
+    "url": "https://open.spotify.com/track/1kcV2LJxt5v0s2cEGtEJ5i",
+    "duration_ms": 268833,
+    "popularity": null,
+    "rank": 24
    },
    {
     "id": "65wdzLeZLnsJf0Z1CQrAKQ",
@@ -1189,7 +1237,7 @@
     "url": "https://open.spotify.com/track/65wdzLeZLnsJf0Z1CQrAKQ",
     "duration_ms": 180960,
     "popularity": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": "7u5B4ptccyg8T7NPfByhE7",
@@ -1205,7 +1253,7 @@
     "url": "https://open.spotify.com/track/7u5B4ptccyg8T7NPfByhE7",
     "duration_ms": 255721,
     "popularity": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": "07koEqsKHZTlGVMC9eoEjO",
@@ -1220,7 +1268,7 @@
     "url": "https://open.spotify.com/track/07koEqsKHZTlGVMC9eoEjO",
     "duration_ms": 235426,
     "popularity": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": "2Iik2dNqgN0GVAbKupbig5",
@@ -1237,7 +1285,7 @@
     "url": "https://open.spotify.com/track/2Iik2dNqgN0GVAbKupbig5",
     "duration_ms": 67203,
     "popularity": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": "4nriYsKSq1VmiamjZOB4Tp",
@@ -1253,21 +1301,6 @@
     "art_small": "https://i.scdn.co/image/ab67616d0000485156eb8ba91fb3333b57daf676",
     "url": "https://open.spotify.com/track/4nriYsKSq1VmiamjZOB4Tp",
     "duration_ms": 222375,
-    "popularity": null,
-    "rank": 28
-   },
-   {
-    "id": "5TVM67jKhJM48sY7tvHrMO",
-    "name": "432 Hz Sleep Music",
-    "artists": [
-     "Miracle Tones"
-    ],
-    "album": "432 Hz Deep Sleep",
-    "year": "2023",
-    "art": "https://i.scdn.co/image/ab67616d0000b2732f2dfda23744de37668fea04",
-    "art_small": "https://i.scdn.co/image/ab67616d000048512f2dfda23744de37668fea04",
-    "url": "https://open.spotify.com/track/5TVM67jKhJM48sY7tvHrMO",
-    "duration_ms": 168500,
     "popularity": null,
     "rank": 29
    },
@@ -1401,34 +1434,20 @@
     "rank": 37
    },
    {
-    "id": "08kTa3SL9sV6Iy8KLKtGql",
-    "name": "Kasoor",
+    "id": "7qkxyDKLcLSHW1j5Of4x8g",
+    "name": "Sunehra",
     "artists": [
-     "Prateek Kuhad"
+     "Lost Stories",
+     "JAI DHIR"
     ],
-    "album": "Kasoor",
-    "year": "2020",
-    "art": "https://i.scdn.co/image/ab67616d0000b273ae7abe97f7020d657e87bbec",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851ae7abe97f7020d657e87bbec",
-    "url": "https://open.spotify.com/track/08kTa3SL9sV6Iy8KLKtGql",
-    "duration_ms": 197549,
+    "album": "Marigold Soundsystem II",
+    "year": "2025",
+    "art": "https://i.scdn.co/image/ab67616d0000b273d685344464dc82ddd17814a2",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851d685344464dc82ddd17814a2",
+    "url": "https://open.spotify.com/track/7qkxyDKLcLSHW1j5Of4x8g",
+    "duration_ms": 144600,
     "popularity": null,
     "rank": 38
-   },
-   {
-    "id": "1ZiReD9pPTttQWwSoYqdyH",
-    "name": "Aankhon Se Batana",
-    "artists": [
-     "Dikshant"
-    ],
-    "album": "Aankhon Se Batana",
-    "year": "2022",
-    "art": "https://i.scdn.co/image/ab67616d0000b27316fc8a384ed52ccb50d3b782",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485116fc8a384ed52ccb50d3b782",
-    "url": "https://open.spotify.com/track/1ZiReD9pPTttQWwSoYqdyH",
-    "duration_ms": 221271,
-    "popularity": null,
-    "rank": 39
    },
    {
     "id": "2iVj11OdEBNIGUv9f7jGPK",
@@ -1445,7 +1464,7 @@
     "url": "https://open.spotify.com/track/2iVj11OdEBNIGUv9f7jGPK",
     "duration_ms": 154473,
     "popularity": null,
-    "rank": 40
+    "rank": 39
    },
    {
     "id": "3X5rGVs24gFcOi7oKazC4x",
@@ -1464,55 +1483,22 @@
     "url": "https://open.spotify.com/track/3X5rGVs24gFcOi7oKazC4x",
     "duration_ms": 282079,
     "popularity": null,
+    "rank": 40
+   },
+   {
+    "id": "08kTa3SL9sV6Iy8KLKtGql",
+    "name": "Kasoor",
+    "artists": [
+     "Prateek Kuhad"
+    ],
+    "album": "Kasoor",
+    "year": "2020",
+    "art": "https://i.scdn.co/image/ab67616d0000b273ae7abe97f7020d657e87bbec",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851ae7abe97f7020d657e87bbec",
+    "url": "https://open.spotify.com/track/08kTa3SL9sV6Iy8KLKtGql",
+    "duration_ms": 197549,
+    "popularity": null,
     "rank": 41
-   },
-   {
-    "id": "3gixnmepHSsyAuho34rprN",
-    "name": "Khat",
-    "artists": [
-     "Navjot Ahuja"
-    ],
-    "album": "Khat",
-    "year": "2025",
-    "art": "https://i.scdn.co/image/ab67616d0000b273d421c37d9cf4bbee71844c24",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851d421c37d9cf4bbee71844c24",
-    "url": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN",
-    "duration_ms": 296222,
-    "popularity": null,
-    "rank": 42
-   },
-   {
-    "id": "6vVMip1WtLxZu7Z5j5q69g",
-    "name": "Ajeeb Dastan Hai Yeh (From \"Dil Apna Aur Preet Parai\")",
-    "artists": [
-     "Lata Mangeshkar",
-     "Shailendra",
-     "Shankar Jaikishan"
-    ],
-    "album": "Best of Lata Mangeshkar Hits, Vol. 1",
-    "year": "2025",
-    "art": "https://i.scdn.co/image/ab67616d0000b273005a2f1fed7f65c6715a99b0",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851005a2f1fed7f65c6715a99b0",
-    "url": "https://open.spotify.com/track/6vVMip1WtLxZu7Z5j5q69g",
-    "duration_ms": 315627,
-    "popularity": null,
-    "rank": 43
-   },
-   {
-    "id": "7qkxyDKLcLSHW1j5Of4x8g",
-    "name": "Sunehra",
-    "artists": [
-     "Lost Stories",
-     "JAI DHIR"
-    ],
-    "album": "Marigold Soundsystem II",
-    "year": "2025",
-    "art": "https://i.scdn.co/image/ab67616d0000b273d685344464dc82ddd17814a2",
-    "art_small": "https://i.scdn.co/image/ab67616d00004851d685344464dc82ddd17814a2",
-    "url": "https://open.spotify.com/track/7qkxyDKLcLSHW1j5Of4x8g",
-    "duration_ms": 144600,
-    "popularity": null,
-    "rank": 44
    },
    {
     "id": "0Rs32kcqjFYA1u58JtLoWB",
@@ -1529,23 +1515,7 @@
     "url": "https://open.spotify.com/track/0Rs32kcqjFYA1u58JtLoWB",
     "duration_ms": 255037,
     "popularity": null,
-    "rank": 45
-   },
-   {
-    "id": "0kosUz0jePvjiz4ctmR6wL",
-    "name": "Dai Dai",
-    "artists": [
-     "Shakira",
-     "Burna Boy"
-    ],
-    "album": "Dai Dai",
-    "year": "2026",
-    "art": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485103cadf1b3fe324c1dc710ed4",
-    "url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
-    "duration_ms": 223448,
-    "popularity": null,
-    "rank": 46
+    "rank": 42
    },
    {
     "id": "13n8ayQM6LzoB03N3sMGdE",
@@ -1560,7 +1530,7 @@
     "url": "https://open.spotify.com/track/13n8ayQM6LzoB03N3sMGdE",
     "duration_ms": 213488,
     "popularity": null,
-    "rank": 47
+    "rank": 43
    },
    {
     "id": "1XFZMenJ30FfGOsj8X5sqf",
@@ -1577,7 +1547,22 @@
     "url": "https://open.spotify.com/track/1XFZMenJ30FfGOsj8X5sqf",
     "duration_ms": 246741,
     "popularity": null,
-    "rank": 48
+    "rank": 44
+   },
+   {
+    "id": "1ZiReD9pPTttQWwSoYqdyH",
+    "name": "Aankhon Se Batana",
+    "artists": [
+     "Dikshant"
+    ],
+    "album": "Aankhon Se Batana",
+    "year": "2022",
+    "art": "https://i.scdn.co/image/ab67616d0000b27316fc8a384ed52ccb50d3b782",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485116fc8a384ed52ccb50d3b782",
+    "url": "https://open.spotify.com/track/1ZiReD9pPTttQWwSoYqdyH",
+    "duration_ms": 221271,
+    "popularity": null,
+    "rank": 45
    },
    {
     "id": "1a8w8nlIyIhE2W1HIayKnl",
@@ -1594,7 +1579,7 @@
     "url": "https://open.spotify.com/track/1a8w8nlIyIhE2W1HIayKnl",
     "duration_ms": 193832,
     "popularity": null,
-    "rank": 49
+    "rank": 46
    },
    {
     "id": "1fd0jGrBcc5QgJ943ymvEh",
@@ -1608,6 +1593,53 @@
     "art_small": "https://i.scdn.co/image/ab67616d000048514c7ab083e780d9f4f9931bb4",
     "url": "https://open.spotify.com/track/1fd0jGrBcc5QgJ943ymvEh",
     "duration_ms": 241293,
+    "popularity": null,
+    "rank": 47
+   },
+   {
+    "id": "1gp9frbLJZRdvu7GFfTKbX",
+    "name": "Asla Najaij",
+    "artists": [
+     "Simiran Kaur Dhadli",
+     "Zealo"
+    ],
+    "album": "Asla Najaij",
+    "year": "2026",
+    "art": "https://i.scdn.co/image/ab67616d0000b273649d4fdc6daf7947841dad7a",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851649d4fdc6daf7947841dad7a",
+    "url": "https://open.spotify.com/track/1gp9frbLJZRdvu7GFfTKbX",
+    "duration_ms": 141900,
+    "popularity": null,
+    "rank": 48
+   },
+   {
+    "id": "1lORkxEMmsCZqhoxcmk3A3",
+    "name": "Nothing",
+    "artists": [
+     "Bruno Major"
+    ],
+    "album": "To Let A Good Thing Die",
+    "year": "2020",
+    "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
+    "url": "https://open.spotify.com/track/1lORkxEMmsCZqhoxcmk3A3",
+    "duration_ms": 162797,
+    "popularity": null,
+    "rank": 49
+   },
+   {
+    "id": "1wIyr1y5wiWqo7nqbxHpWt",
+    "name": "FRIENDS",
+    "artists": [
+     "Marshmello",
+     "Anne-Marie"
+    ],
+    "album": "FRIENDS",
+    "year": "2018",
+    "art": "https://i.scdn.co/image/ab67616d0000b273e2c879f3983d1488f2c3ca4e",
+    "art_small": "https://i.scdn.co/image/ab67616d00004851e2c879f3983d1488f2c3ca4e",
+    "url": "https://open.spotify.com/track/1wIyr1y5wiWqo7nqbxHpWt",
+    "duration_ms": 201733,
     "popularity": null,
     "rank": 50
    }
@@ -1915,6 +1947,24 @@
     "rank": 18
    },
    {
+    "id": "59k0VPRjNwVg6P9HVHMW2N",
+    "name": "Mileya Mileya",
+    "artists": [
+     "Sachin-Jigar",
+     "Rekha Bhardwaj",
+     "Jigar Saraiya",
+     "Priya Andrews"
+    ],
+    "album": "Happy Ending (Original Motion Picture Soundtrack)",
+    "year": "2014",
+    "art": "https://i.scdn.co/image/ab67616d0000b27327645f4be53466f0a62a6b3e",
+    "art_small": "https://i.scdn.co/image/ab67616d0000485127645f4be53466f0a62a6b3e",
+    "url": "https://open.spotify.com/track/59k0VPRjNwVg6P9HVHMW2N",
+    "duration_ms": 266279,
+    "popularity": null,
+    "rank": 19
+   },
+   {
     "id": "60nxFG3LCviPvdTX5JU2iB",
     "name": "Vida Karo",
     "artists": [
@@ -1930,7 +1980,7 @@
     "url": "https://open.spotify.com/track/60nxFG3LCviPvdTX5JU2iB",
     "duration_ms": 270217,
     "popularity": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": "6q7bXTv3yBedHblKRoC5uu",
@@ -1945,7 +1995,7 @@
     "url": "https://open.spotify.com/track/6q7bXTv3yBedHblKRoC5uu",
     "duration_ms": 214603,
     "popularity": null,
-    "rank": 20
+    "rank": 21
    },
    {
     "id": "2OvldWM8rVnp7QCn9eCrr1",
@@ -1962,7 +2012,7 @@
     "url": "https://open.spotify.com/track/2OvldWM8rVnp7QCn9eCrr1",
     "duration_ms": 285000,
     "popularity": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": "4Nu6be6Wgvqq60hFoRMqsc",
@@ -1977,24 +2027,6 @@
     "art_small": "https://i.scdn.co/image/ab67616d00004851379298ceb1e3c8e52048eeba",
     "url": "https://open.spotify.com/track/4Nu6be6Wgvqq60hFoRMqsc",
     "duration_ms": 337360,
-    "popularity": null,
-    "rank": 22
-   },
-   {
-    "id": "59k0VPRjNwVg6P9HVHMW2N",
-    "name": "Mileya Mileya",
-    "artists": [
-     "Sachin-Jigar",
-     "Rekha Bhardwaj",
-     "Jigar Saraiya",
-     "Priya Andrews"
-    ],
-    "album": "Happy Ending (Original Motion Picture Soundtrack)",
-    "year": "2014",
-    "art": "https://i.scdn.co/image/ab67616d0000b27327645f4be53466f0a62a6b3e",
-    "art_small": "https://i.scdn.co/image/ab67616d0000485127645f4be53466f0a62a6b3e",
-    "url": "https://open.spotify.com/track/59k0VPRjNwVg6P9HVHMW2N",
-    "duration_ms": 266279,
     "popularity": null,
     "rank": 23
    },
@@ -2453,37 +2485,15 @@
     "popularity": null
    },
    {
-    "id": "5GnnSrwNCGyfAU4zuIytiS",
-    "name": "Mohit Chauhan",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab6761610000517416691117e2ba803946b203ba",
-    "url": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS",
-    "popularity": null
-   },
-   {
-    "id": "09aWOipSJalkgLg7vOOUlY",
-    "name": "Chezka",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051743645bcf559053f6feeba3ad2",
-    "url": "https://open.spotify.com/artist/09aWOipSJalkgLg7vOOUlY",
-    "popularity": null
-   },
-   {
-    "id": "1SJOL9HJ08YOn92lFcYf8a",
-    "name": "Shankar Mahadevan",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051743f27a828c24d73cf0427e2e7",
-    "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a",
-    "popularity": null
-   },
-   {
     "id": "1mBydYMVBECdDmMfE2sEUO",
     "name": "Sachin-Jigar",
     "genres": [],
     "image": "https://i.scdn.co/image/ab67616100005174bb4064bef3a825344d5eb79e",
     "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO",
     "popularity": null
-   },
+   }
+  ],
+  "medium_term": [
    {
     "id": "1mYsTxnqsietFxj1OgoGbG",
     "name": "A.R. Rahman",
@@ -2492,54 +2502,12 @@
     "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG",
     "popularity": null
    },
-   {
-    "id": "1GE8jiWTAhX18vP7Wqxig9",
-    "name": "Hamza Malik",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174e6515e74b8cf13b417b273df",
-    "url": "https://open.spotify.com/artist/1GE8jiWTAhX18vP7Wqxig9",
-    "popularity": null
-   },
-   {
-    "id": "465OXuCU8YZNmVG1leLwQ9",
-    "name": "Shashwat Sachdev",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab6761610000517454f120e72388f1c5c3aa3edd",
-    "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9",
-    "popularity": null
-   },
-   {
-    "id": "4f7KfxeHq9BiylGmyXepGt",
-    "name": "Tanishk Bagchi",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab6761610000517496f049daefd1875282baab0a",
-    "url": "https://open.spotify.com/artist/4f7KfxeHq9BiylGmyXepGt",
-    "popularity": null
-   },
-   {
-    "id": "0oOet2f43PA68X5RxKobEy",
-    "name": "Shreya Ghoshal",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174e7ce89a9f5d11e0ba26677eb",
-    "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy",
-    "popularity": null
-   }
-  ],
-  "medium_term": [
    {
     "id": "1wRPtKGflJrBx9BmLsSwlU",
     "name": "Pritam",
     "genres": [],
     "image": "https://i.scdn.co/image/ab67616100005174cb6926f44f620555ba444fca",
     "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU",
-    "popularity": null
-   },
-   {
-    "id": "1mYsTxnqsietFxj1OgoGbG",
-    "name": "A.R. Rahman",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174b19af0ea736c6228d6eb539c",
-    "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG",
     "popularity": null
    },
    {
@@ -2575,27 +2543,11 @@
     "popularity": null
    },
    {
-    "id": "3ozYqVCLohfpXIhalkhM8D",
-    "name": "Aditya Rikhari",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174482c8b15eab378fdebc5e05e",
-    "url": "https://open.spotify.com/artist/3ozYqVCLohfpXIhalkhM8D",
-    "popularity": null
-   },
-   {
     "id": "0oOet2f43PA68X5RxKobEy",
     "name": "Shreya Ghoshal",
     "genres": [],
     "image": "https://i.scdn.co/image/ab67616100005174e7ce89a9f5d11e0ba26677eb",
     "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy",
-    "popularity": null
-   },
-   {
-    "id": "4gdMJYnopf2nEUcanAwstx",
-    "name": "Anuv Jain",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174a837a6cb82dd949d5e1f9b53",
-    "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx",
     "popularity": null
    },
    {
@@ -2607,11 +2559,19 @@
     "popularity": null
    },
    {
-    "id": "0tC995Rfn9k2l7nqgCZsV7",
-    "name": "Prateek Kuhad",
+    "id": "3ozYqVCLohfpXIhalkhM8D",
+    "name": "Aditya Rikhari",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174ccfd7611abf26821fc8ea240",
-    "url": "https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7",
+    "image": "https://i.scdn.co/image/ab67616100005174482c8b15eab378fdebc5e05e",
+    "url": "https://open.spotify.com/artist/3ozYqVCLohfpXIhalkhM8D",
+    "popularity": null
+   },
+   {
+    "id": "4gdMJYnopf2nEUcanAwstx",
+    "name": "Anuv Jain",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174a837a6cb82dd949d5e1f9b53",
+    "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx",
     "popularity": null
    },
    {
@@ -2623,11 +2583,11 @@
     "popularity": null
    },
    {
-    "id": "5GnnSrwNCGyfAU4zuIytiS",
-    "name": "Mohit Chauhan",
+    "id": "0tC995Rfn9k2l7nqgCZsV7",
+    "name": "Prateek Kuhad",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab6761610000517416691117e2ba803946b203ba",
-    "url": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS",
+    "image": "https://i.scdn.co/image/ab67616100005174ccfd7611abf26821fc8ea240",
+    "url": "https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7",
     "popularity": null
    },
    {
@@ -2639,18 +2599,18 @@
     "popularity": null
    },
    {
-    "id": "4rXABp4A7KjG9elWFNAbO4",
-    "name": "Miracle Tones",
+    "id": "5GnnSrwNCGyfAU4zuIytiS",
+    "name": "Mohit Chauhan",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174397a7a1c7bbae495a35e8694",
-    "url": "https://open.spotify.com/artist/4rXABp4A7KjG9elWFNAbO4",
+    "image": "https://i.scdn.co/image/ab6761610000517416691117e2ba803946b203ba",
+    "url": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS",
     "popularity": null
    },
    {
     "id": "4RCALXqxv2udxtuLatKPSi",
     "name": "Lost Stories",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174964ce61c8e429f3323cd9d68",
+    "image": "https://i.scdn.co/image/ab67616100005174e5cf3d9707ed2bdb57f55623",
     "url": "https://open.spotify.com/artist/4RCALXqxv2udxtuLatKPSi",
     "popularity": null
    },
@@ -2660,14 +2620,6 @@
     "genres": [],
     "image": "https://i.scdn.co/image/ab676161000051743f27a828c24d73cf0427e2e7",
     "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a",
-    "popularity": null
-   },
-   {
-    "id": "2FPwX3Gh0w4Qr1v3zSTtcT",
-    "name": "Papon",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab6761610000517429f045bb0d86147623b01b24",
-    "url": "https://open.spotify.com/artist/2FPwX3Gh0w4Qr1v3zSTtcT",
     "popularity": null
    },
    {
@@ -2684,6 +2636,14 @@
     "genres": [],
     "image": "https://i.scdn.co/image/ab67616100005174e420e50a3b2dba350dfa2d01",
     "url": "https://open.spotify.com/artist/74OaRjmyh0XyRZsQQQ5l7c",
+    "popularity": null
+   },
+   {
+    "id": "2FPwX3Gh0w4Qr1v3zSTtcT",
+    "name": "Papon",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab6761610000517429f045bb0d86147623b01b24",
+    "url": "https://open.spotify.com/artist/2FPwX3Gh0w4Qr1v3zSTtcT",
     "popularity": null
    },
    {
@@ -2735,19 +2695,27 @@
     "popularity": null
    },
    {
-    "id": "4q7O0NIvhz0G1IgyfOmdcz",
-    "name": "Swanand Kirkire",
+    "id": "5wJ1H6ud777odtZl5gG507",
+    "name": "Vishal Mishra",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab6761610000517436452e33d096b25da0bd15da",
-    "url": "https://open.spotify.com/artist/4q7O0NIvhz0G1IgyfOmdcz",
+    "image": "https://i.scdn.co/image/ab676161000051748e096a3315dfcbd9ad09626d",
+    "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507",
     "popularity": null
    },
    {
     "id": "3cKNppGLfcxdt9CtoHEZmQ",
     "name": "Ali Zafar",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051747c318b35e3be48fe8f5a0a38",
+    "image": "https://i.scdn.co/image/ab67616100005174cd94f84fba07b0e72a85afa3",
     "url": "https://open.spotify.com/artist/3cKNppGLfcxdt9CtoHEZmQ",
+    "popularity": null
+   },
+   {
+    "id": "6RaFiPHsbMRHJ4u4UWf6II",
+    "name": "Adarsh Rao",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174d8c5f1ee79e04377cbc2953a",
+    "url": "https://open.spotify.com/artist/6RaFiPHsbMRHJ4u4UWf6II",
     "popularity": null
    },
    {
@@ -2756,6 +2724,14 @@
     "genres": [],
     "image": "https://i.scdn.co/image/ab676161000051740b5162a71d6f7914c81e5a05",
     "url": "https://open.spotify.com/artist/3TOhzLRYnkkul71yRBxIoM",
+    "popularity": null
+   },
+   {
+    "id": "4q7O0NIvhz0G1IgyfOmdcz",
+    "name": "Swanand Kirkire",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab6761610000517436452e33d096b25da0bd15da",
+    "url": "https://open.spotify.com/artist/4q7O0NIvhz0G1IgyfOmdcz",
     "popularity": null
    },
    {
@@ -2799,35 +2775,11 @@
     "popularity": null
    },
    {
-    "id": "0GF4shudTAFv8ak9eWdd4Y",
-    "name": "Kishore Kumar",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174c9ac92d87de28795c1c49730",
-    "url": "https://open.spotify.com/artist/0GF4shudTAFv8ak9eWdd4Y",
-    "popularity": null
-   },
-   {
     "id": "0y59o4v8uw5crbN9M3JiL1",
     "name": "Badshah",
     "genres": [],
     "image": "https://i.scdn.co/image/ab67616100005174c2b02f1ca1503fa275fb7a10",
     "url": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1",
-    "popularity": null
-   },
-   {
-    "id": "3iGhlvzpXc0UHBQ7klAItX",
-    "name": "Mitraz",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174e96a339b04840c8fb801ccb4",
-    "url": "https://open.spotify.com/artist/3iGhlvzpXc0UHBQ7klAItX",
-    "popularity": null
-   },
-   {
-    "id": "5wJ1H6ud777odtZl5gG507",
-    "name": "Vishal Mishra",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051745df1a8b05ec7b3849838676a",
-    "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507",
     "popularity": null
    },
    {
@@ -2839,27 +2791,11 @@
     "popularity": null
    },
    {
-    "id": "7b6Ui7JVaBDEfZB9k6nHL0",
-    "name": "The Local Train",
+    "id": "7pVf872VEuJQBwiuRFSg4w",
+    "name": "Navjot Ahuja",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051747aa6748dcf92d2eff597f154",
-    "url": "https://open.spotify.com/artist/7b6Ui7JVaBDEfZB9k6nHL0",
-    "popularity": null
-   },
-   {
-    "id": "05etL4pzWd6TSv1x5WrlG3",
-    "name": "Faheem Abdullah",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174665c45299be5d810caf717c2",
-    "url": "https://open.spotify.com/artist/05etL4pzWd6TSv1x5WrlG3",
-    "popularity": null
-   },
-   {
-    "id": "0lxFJDXOwwxbYpo0EnA51Z",
-    "name": "Janisht Joshi",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174014ac462129125efb956c1f7",
-    "url": "https://open.spotify.com/artist/0lxFJDXOwwxbYpo0EnA51Z",
+    "image": "https://i.scdn.co/image/ab67616100005174fc25b09e6a4ca0fae1ce7adb",
+    "url": "https://open.spotify.com/artist/7pVf872VEuJQBwiuRFSg4w",
     "popularity": null
    },
    {
@@ -2887,14 +2823,6 @@
     "popularity": null
    },
    {
-    "id": "2n4q8jLM4WLwlva1sZ2WRx",
-    "name": "Chaar Diwaari",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051747893d3d72cd3b06791652580",
-    "url": "https://open.spotify.com/artist/2n4q8jLM4WLwlva1sZ2WRx",
-    "popularity": null
-   },
-   {
     "id": "2oSONSC9zQ4UonDKnLqksx",
     "name": "Atif Aslam",
     "genres": [],
@@ -2903,11 +2831,11 @@
     "popularity": null
    },
    {
-    "id": "61JrslREXq98hurYL2hYoc",
-    "name": "Lata Mangeshkar",
+    "id": "3lRhKw5gfTNnpnPFFE7TfQ",
+    "name": "Maan Panu",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174a0199b159c0c5a9f62333d32",
-    "url": "https://open.spotify.com/artist/61JrslREXq98hurYL2hYoc",
+    "image": "https://i.scdn.co/image/ab676161000051747cfc55315d06d54da27c6b72",
+    "url": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ",
     "popularity": null
    },
    {
@@ -2919,11 +2847,11 @@
     "popularity": null
    },
    {
-    "id": "7pVf872VEuJQBwiuRFSg4w",
-    "name": "Navjot Ahuja",
+    "id": "0sSxphmGskGCKlwB9xa6WU",
+    "name": "Himesh Reshammiya",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174fc25b09e6a4ca0fae1ce7adb",
-    "url": "https://open.spotify.com/artist/7pVf872VEuJQBwiuRFSg4w",
+    "image": "https://i.scdn.co/image/ab676161000051742cfc402fa29cd2949023a8bf",
+    "url": "https://open.spotify.com/artist/0sSxphmGskGCKlwB9xa6WU",
     "popularity": null
    }
   ],
@@ -2977,22 +2905,6 @@
     "popularity": null
    },
    {
-    "id": "0tC995Rfn9k2l7nqgCZsV7",
-    "name": "Prateek Kuhad",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174ccfd7611abf26821fc8ea240",
-    "url": "https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7",
-    "popularity": null
-   },
-   {
-    "id": "4gdMJYnopf2nEUcanAwstx",
-    "name": "Anuv Jain",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174a837a6cb82dd949d5e1f9b53",
-    "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx",
-    "popularity": null
-   },
-   {
     "id": "74OaRjmyh0XyRZsQQQ5l7c",
     "name": "Jasleen Royal",
     "genres": [],
@@ -3009,19 +2921,27 @@
     "popularity": null
    },
    {
+    "id": "4gdMJYnopf2nEUcanAwstx",
+    "name": "Anuv Jain",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174a837a6cb82dd949d5e1f9b53",
+    "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx",
+    "popularity": null
+   },
+   {
+    "id": "0tC995Rfn9k2l7nqgCZsV7",
+    "name": "Prateek Kuhad",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174ccfd7611abf26821fc8ea240",
+    "url": "https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7",
+    "popularity": null
+   },
+   {
     "id": "0L5GV6LN8SWWUWIdBbTLTZ",
     "name": "Shankar-Ehsaan-Loy",
     "genres": [],
     "image": "https://i.scdn.co/image/ab676161000051743db0499a689aa9b4a47ebba3",
     "url": "https://open.spotify.com/artist/0L5GV6LN8SWWUWIdBbTLTZ",
-    "popularity": null
-   },
-   {
-    "id": "2oSONSC9zQ4UonDKnLqksx",
-    "name": "Atif Aslam",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174c40600e02356cc86f0debe84",
-    "url": "https://open.spotify.com/artist/2oSONSC9zQ4UonDKnLqksx",
     "popularity": null
    },
    {
@@ -3033,19 +2953,19 @@
     "popularity": null
    },
    {
+    "id": "2oSONSC9zQ4UonDKnLqksx",
+    "name": "Atif Aslam",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174c40600e02356cc86f0debe84",
+    "url": "https://open.spotify.com/artist/2oSONSC9zQ4UonDKnLqksx",
+    "popularity": null
+   },
+   {
     "id": "5GnnSrwNCGyfAU4zuIytiS",
     "name": "Mohit Chauhan",
     "genres": [],
     "image": "https://i.scdn.co/image/ab6761610000517416691117e2ba803946b203ba",
     "url": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS",
-    "popularity": null
-   },
-   {
-    "id": "2GoeZ0qOTt6kjsWW4eA6LS",
-    "name": "Darshan Raval",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174b26146b5962c243babaa11f0",
-    "url": "https://open.spotify.com/artist/2GoeZ0qOTt6kjsWW4eA6LS",
     "popularity": null
    },
    {
@@ -3060,7 +2980,7 @@
     "id": "5wJ1H6ud777odtZl5gG507",
     "name": "Vishal Mishra",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051745df1a8b05ec7b3849838676a",
+    "image": "https://i.scdn.co/image/ab676161000051748e096a3315dfcbd9ad09626d",
     "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507",
     "popularity": null
    },
@@ -3068,7 +2988,7 @@
     "id": "4RCALXqxv2udxtuLatKPSi",
     "name": "Lost Stories",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174964ce61c8e429f3323cd9d68",
+    "image": "https://i.scdn.co/image/ab67616100005174e5cf3d9707ed2bdb57f55623",
     "url": "https://open.spotify.com/artist/4RCALXqxv2udxtuLatKPSi",
     "popularity": null
    },
@@ -3081,6 +3001,14 @@
     "popularity": null
    },
    {
+    "id": "2GoeZ0qOTt6kjsWW4eA6LS",
+    "name": "Darshan Raval",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174b26146b5962c243babaa11f0",
+    "url": "https://open.spotify.com/artist/2GoeZ0qOTt6kjsWW4eA6LS",
+    "popularity": null
+   },
+   {
     "id": "2n4q8jLM4WLwlva1sZ2WRx",
     "name": "Chaar Diwaari",
     "genres": [],
@@ -3089,11 +3017,19 @@
     "popularity": null
    },
    {
-    "id": "7b6Ui7JVaBDEfZB9k6nHL0",
-    "name": "The Local Train",
+    "id": "2oBG74gAocPMFv6Ij9ykdo",
+    "name": "Seedhe Maut",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051747aa6748dcf92d2eff597f154",
-    "url": "https://open.spotify.com/artist/7b6Ui7JVaBDEfZB9k6nHL0",
+    "image": "https://i.scdn.co/image/ab67616100005174dbfd70ecee8d42dfd5fbb29d",
+    "url": "https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo",
+    "popularity": null
+   },
+   {
+    "id": "6pYc4P7IWYwWttTPzYkDV4",
+    "name": "Garvit - Priyansh",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174be65e8bec0f0615d01a71ecb",
+    "url": "https://open.spotify.com/artist/6pYc4P7IWYwWttTPzYkDV4",
     "popularity": null
    },
    {
@@ -3113,14 +3049,6 @@
     "popularity": null
    },
    {
-    "id": "2oBG74gAocPMFv6Ij9ykdo",
-    "name": "Seedhe Maut",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174dbfd70ecee8d42dfd5fbb29d",
-    "url": "https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo",
-    "popularity": null
-   },
-   {
     "id": "0oOet2f43PA68X5RxKobEy",
     "name": "Shreya Ghoshal",
     "genres": [],
@@ -3129,11 +3057,11 @@
     "popularity": null
    },
    {
-    "id": "6pYc4P7IWYwWttTPzYkDV4",
-    "name": "Garvit - Priyansh",
+    "id": "7b6Ui7JVaBDEfZB9k6nHL0",
+    "name": "The Local Train",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174be65e8bec0f0615d01a71ecb",
-    "url": "https://open.spotify.com/artist/6pYc4P7IWYwWttTPzYkDV4",
+    "image": "https://i.scdn.co/image/ab676161000051747aa6748dcf92d2eff597f154",
+    "url": "https://open.spotify.com/artist/7b6Ui7JVaBDEfZB9k6nHL0",
     "popularity": null
    },
    {
@@ -3177,27 +3105,19 @@
     "popularity": null
    },
    {
-    "id": "3iGhlvzpXc0UHBQ7klAItX",
-    "name": "Mitraz",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174e96a339b04840c8fb801ccb4",
-    "url": "https://open.spotify.com/artist/3iGhlvzpXc0UHBQ7klAItX",
-    "popularity": null
-   },
-   {
-    "id": "4IKVDbCSBTxBeAsMKjAuTs",
-    "name": "Armaan Malik",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174363d9b8ebe3df4a4ce2d91e0",
-    "url": "https://open.spotify.com/artist/4IKVDbCSBTxBeAsMKjAuTs",
-    "popularity": null
-   },
-   {
     "id": "6jf2eKjiPT6P18RbOSLzf0",
     "name": "Arko",
     "genres": [],
     "image": "https://i.scdn.co/image/ab6761610000517437b6000b2144130f3a19df41",
     "url": "https://open.spotify.com/artist/6jf2eKjiPT6P18RbOSLzf0",
+    "popularity": null
+   },
+   {
+    "id": "3iGhlvzpXc0UHBQ7klAItX",
+    "name": "Mitraz",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174e96a339b04840c8fb801ccb4",
+    "url": "https://open.spotify.com/artist/3iGhlvzpXc0UHBQ7klAItX",
     "popularity": null
    },
    {
@@ -3217,27 +3137,11 @@
     "popularity": null
    },
    {
-    "id": "3cqeO3muWIW5uSmUDNCmyT",
-    "name": "Rekha Bhardwaj",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab676161000051741bdf1e607a65442ffbe3b7f6",
-    "url": "https://open.spotify.com/artist/3cqeO3muWIW5uSmUDNCmyT",
-    "popularity": null
-   },
-   {
     "id": "0cPN6x5LmDIZjp6gFmAkqw",
     "name": "Twin Strings",
     "genres": [],
     "image": "https://i.scdn.co/image/ab67616100005174a2bc029b1dfeecc368f2ecaf",
     "url": "https://open.spotify.com/artist/0cPN6x5LmDIZjp6gFmAkqw",
-    "popularity": null
-   },
-   {
-    "id": "6WOdPJmexxFINcKMkP2jMG",
-    "name": "Sachet Tandon",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174e34fad78221a2cb31da57946",
-    "url": "https://open.spotify.com/artist/6WOdPJmexxFINcKMkP2jMG",
     "popularity": null
    },
    {
@@ -3257,27 +3161,19 @@
     "popularity": null
    },
    {
-    "id": "3pQ4aA7dkolyjUAMrVScgh",
-    "name": "Manan Bhardwaj",
+    "id": "3cqeO3muWIW5uSmUDNCmyT",
+    "name": "Rekha Bhardwaj",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174ea01ae6521023756d615a007",
-    "url": "https://open.spotify.com/artist/3pQ4aA7dkolyjUAMrVScgh",
+    "image": "https://i.scdn.co/image/ab676161000051741bdf1e607a65442ffbe3b7f6",
+    "url": "https://open.spotify.com/artist/3cqeO3muWIW5uSmUDNCmyT",
     "popularity": null
    },
    {
-    "id": "5NHm4TU5Twz7owibYxJfFU",
-    "name": "King",
+    "id": "6WOdPJmexxFINcKMkP2jMG",
+    "name": "Sachet Tandon",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174d54136522ccd1e230efd20fa",
-    "url": "https://open.spotify.com/artist/5NHm4TU5Twz7owibYxJfFU",
-    "popularity": null
-   },
-   {
-    "id": "5lMNphVhMLvhFmTWiKiLA2",
-    "name": "Zaeden",
-    "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174fb1618c778af375c0e42033b",
-    "url": "https://open.spotify.com/artist/5lMNphVhMLvhFmTWiKiLA2",
+    "image": "https://i.scdn.co/image/ab67616100005174e34fad78221a2cb31da57946",
+    "url": "https://open.spotify.com/artist/6WOdPJmexxFINcKMkP2jMG",
     "popularity": null
    },
    {
@@ -3289,19 +3185,19 @@
     "popularity": null
    },
    {
-    "id": "6ohaQzKaXrobAL8paLSaxq",
-    "name": "Salim–Sulaiman",
+    "id": "3dN9MQpjIyNxyeRfz4EDZe",
+    "name": "Rochak Kohli",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab6761610000517413a6f2195deea1f736d046e4",
-    "url": "https://open.spotify.com/artist/6ohaQzKaXrobAL8paLSaxq",
+    "image": "https://i.scdn.co/image/ab67616100005174e09b58bac3afccac3e6e546b",
+    "url": "https://open.spotify.com/artist/3dN9MQpjIyNxyeRfz4EDZe",
     "popularity": null
    },
    {
-    "id": "1dVygo6tRFXC8CSWURQJq2",
-    "name": "Sonu Nigam",
+    "id": "5NHm4TU5Twz7owibYxJfFU",
+    "name": "King",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174bc959d7569618ec2af2210f5",
-    "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2",
+    "image": "https://i.scdn.co/image/ab67616100005174d54136522ccd1e230efd20fa",
+    "url": "https://open.spotify.com/artist/5NHm4TU5Twz7owibYxJfFU",
     "popularity": null
    },
    {
@@ -3313,6 +3209,14 @@
     "popularity": null
    },
    {
+    "id": "6ohaQzKaXrobAL8paLSaxq",
+    "name": "Salim–Sulaiman",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab6761610000517413a6f2195deea1f736d046e4",
+    "url": "https://open.spotify.com/artist/6ohaQzKaXrobAL8paLSaxq",
+    "popularity": null
+   },
+   {
     "id": "19MVxKZZdPj2X0F8pi0OCT",
     "name": "Sukhwinder Singh",
     "genres": [],
@@ -3321,438 +3225,444 @@
     "popularity": null
    },
    {
-    "id": "3dN9MQpjIyNxyeRfz4EDZe",
-    "name": "Rochak Kohli",
+    "id": "1dVygo6tRFXC8CSWURQJq2",
+    "name": "Sonu Nigam",
     "genres": [],
-    "image": "https://i.scdn.co/image/ab67616100005174e09b58bac3afccac3e6e546b",
-    "url": "https://open.spotify.com/artist/3dN9MQpjIyNxyeRfz4EDZe",
+    "image": "https://i.scdn.co/image/ab67616100005174bc959d7569618ec2af2210f5",
+    "url": "https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2",
+    "popularity": null
+   },
+   {
+    "id": "4ITkqBlf5eoVCOFwsJCnqo",
+    "name": "Harrdy Sandhu",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174139f693337e94ea1023df8fb",
+    "url": "https://open.spotify.com/artist/4ITkqBlf5eoVCOFwsJCnqo",
+    "popularity": null
+   },
+   {
+    "id": "6CC1WUZF9zNnZRC4qigNHx",
+    "name": "Apeksha Pai",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174c48ea854650f8653d8ca4c8d",
+    "url": "https://open.spotify.com/artist/6CC1WUZF9zNnZRC4qigNHx",
+    "popularity": null
+   },
+   {
+    "id": "6EkdbqjOzxxXRn1wgbUPDg",
+    "name": "DrINsaNE",
+    "genres": [],
+    "image": "https://i.scdn.co/image/ab67616100005174742119d6c3fc31313b76b8eb",
+    "url": "https://open.spotify.com/artist/6EkdbqjOzxxXRn1wgbUPDg",
     "popularity": null
    }
   ]
  },
  "recent": [
   {
-   "id": "6ZvNZBqOwyOF2vPPqFG2KS",
-   "name": "Aahatein",
+   "id": "2iC1wys8s4KC6GmMaD1WI8",
+   "name": "Seasons",
    "artists": [
-    "Agnee",
-    "Mohan Kannan",
-    "Koco"
+    "Andrew Nagy",
+    "bailey"
    ],
-   "album": "Aahatein",
+   "album": "Seasons",
    "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b2737365cbb00c9693522360fc26",
-   "art_small": "https://i.scdn.co/image/ab67616d000048517365cbb00c9693522360fc26",
-   "url": "https://open.spotify.com/track/6ZvNZBqOwyOF2vPPqFG2KS",
-   "duration_ms": 219182,
+   "art": "https://i.scdn.co/image/ab67616d0000b273b22b59ecab39b8763661db5c",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851b22b59ecab39b8763661db5c",
+   "url": "https://open.spotify.com/track/2iC1wys8s4KC6GmMaD1WI8",
+   "duration_ms": 206904,
    "popularity": null,
-   "played_at": "2026-11-28T08:18:54.588Z"
+   "played_at": "2026-12-18T04:15:37.645Z"
   },
   {
-   "id": "5PhWZDWInfxjrNLotWYMtt",
-   "name": "Karam Farma De",
+   "id": "4i8ymjnb0YJ64ehdZx5a42",
+   "name": "Spellbound",
    "artists": [
-    "Kumaar",
-    "Amit Trivedi",
-    "Shahid Mallya"
+    "Yuvan"
    ],
-   "album": "Meethe Mein Kya Hai",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273baf03dd243bfed05de4fd701",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851baf03dd243bfed05de4fd701",
-   "url": "https://open.spotify.com/track/5PhWZDWInfxjrNLotWYMtt",
-   "duration_ms": 259333,
+   "album": "Spellbound",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b273f2027ee4e90d8cba00cb88e8",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851f2027ee4e90d8cba00cb88e8",
+   "url": "https://open.spotify.com/track/4i8ymjnb0YJ64ehdZx5a42",
+   "duration_ms": 134237,
    "popularity": null,
-   "played_at": "2026-11-28T08:06:02.480Z"
+   "played_at": "2026-12-17T07:56:51.202Z"
   },
   {
-   "id": "0iAV4HUaAXBZ4U1EBNVM94",
-   "name": "I Met Her Again",
+   "id": "0NXnuTqFQHDsbEIoKIAVCN",
+   "name": "Tere Bina Na Guzara E",
    "artists": [
-    "Maan Panu",
-    "tav"
+    "Josh Brar"
    ],
-   "album": "I Met Her Again",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273c3a744342451ed196bd93073",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851c3a744342451ed196bd93073",
-   "url": "https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94",
-   "duration_ms": 216176,
+   "album": "Tere Bina Na Guzara E",
+   "year": "2024",
+   "art": "https://i.scdn.co/image/ab67616d0000b2739d0ac7f9f66ebbc9d7dd9842",
+   "art_small": "https://i.scdn.co/image/ab67616d000048519d0ac7f9f66ebbc9d7dd9842",
+   "url": "https://open.spotify.com/track/0NXnuTqFQHDsbEIoKIAVCN",
+   "duration_ms": 220800,
    "popularity": null,
-   "played_at": "2026-11-28T08:01:42.677Z"
+   "played_at": "2026-12-17T07:44:19.483Z"
   },
   {
-   "id": "5pkBdzFwC3sAfOvxIvmhL1",
-   "name": "Ae Ajnabee | Coke Studio Bharat",
+   "id": "2C6CJGFLbisteRuY6Plb7b",
+   "name": "Ve Haaniyaan",
    "artists": [
-    "Aditya Rikhari",
-    "Ravator",
-    "Kutle Khan"
+    "Danny",
+    "Avvy Sra",
+    "Sagar"
    ],
-   "album": "Ae Ajnabee | Coke Studio Bharat",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b27365e02873dfdb2207d96235fd",
-   "art_small": "https://i.scdn.co/image/ab67616d0000485165e02873dfdb2207d96235fd",
-   "url": "https://open.spotify.com/track/5pkBdzFwC3sAfOvxIvmhL1",
-   "duration_ms": 259636,
+   "album": "Ve Haaniyaan",
+   "year": "2024",
+   "art": "https://i.scdn.co/image/ab67616d0000b273e6294a607fd865df30585b4e",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851e6294a607fd865df30585b4e",
+   "url": "https://open.spotify.com/track/2C6CJGFLbisteRuY6Plb7b",
+   "duration_ms": 240000,
    "popularity": null,
-   "played_at": "2026-11-28T07:58:06.036Z"
+   "played_at": "2026-12-17T07:40:38.180Z"
   },
   {
-   "id": "3afNMElBBtkRPyR79DMyMJ",
-   "name": "Yeh Duniya",
+   "id": "7qkxyDKLcLSHW1j5Of4x8g",
+   "name": "Sunehra",
    "artists": [
-    "Curtain Blue"
+    "Lost Stories",
+    "JAI DHIR"
    ],
-   "album": "Yeh Duniya",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b2734cdba4f2b1e459e5847f5a8d",
-   "art_small": "https://i.scdn.co/image/ab67616d000048514cdba4f2b1e459e5847f5a8d",
-   "url": "https://open.spotify.com/track/3afNMElBBtkRPyR79DMyMJ",
-   "duration_ms": 155363,
+   "album": "Marigold Soundsystem II",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b273d685344464dc82ddd17814a2",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851d685344464dc82ddd17814a2",
+   "url": "https://open.spotify.com/track/7qkxyDKLcLSHW1j5Of4x8g",
+   "duration_ms": 144600,
    "popularity": null,
-   "played_at": "2026-11-28T07:53:45.871Z"
+   "played_at": "2026-12-17T07:36:37.681Z"
   },
   {
-   "id": "7JL4g6e5EjJH8j1iSyyGYv",
-   "name": "hai pyaar kya?",
-   "artists": [
-    "ANJANA",
-    "Harry Arora",
-    "Swarup Chattopadhyay"
-   ],
-   "album": "hai pyaar kya?",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b2730dee68f87db79a7ba3af33e2",
-   "art_small": "https://i.scdn.co/image/ab67616d000048510dee68f87db79a7ba3af33e2",
-   "url": "https://open.spotify.com/track/7JL4g6e5EjJH8j1iSyyGYv",
-   "duration_ms": 208125,
-   "popularity": null,
-   "played_at": "2026-11-28T07:51:09.978Z"
-  },
-  {
-   "id": "0ny1jaCM7x9NO9RqJBclms",
-   "name": "Darmiyaan - Unplugged",
-   "artists": [
-    "Raghav Kaushik",
-    "Rekha Bhardwaj",
-    "Amrita Saluja"
-   ],
-   "album": "Musafir Cafe - Unplugged (Songs from the Netflix Series)",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b27396754c94370aa1cbf228fbab",
-   "art_small": "https://i.scdn.co/image/ab67616d0000485196754c94370aa1cbf228fbab",
-   "url": "https://open.spotify.com/track/0ny1jaCM7x9NO9RqJBclms",
-   "duration_ms": 301083,
-   "popularity": null,
-   "played_at": "2026-11-28T07:47:41.386Z"
-  },
-  {
-   "id": "2oxJR1QaLRhLMDVZGhf2y2",
-   "name": "Chann (From \"Udta Teer\")",
+   "id": "59k0VPRjNwVg6P9HVHMW2N",
+   "name": "Mileya Mileya",
    "artists": [
     "Sachin-Jigar",
+    "Rekha Bhardwaj",
+    "Jigar Saraiya",
+    "Priya Andrews"
+   ],
+   "album": "Happy Ending (Original Motion Picture Soundtrack)",
+   "year": "2014",
+   "art": "https://i.scdn.co/image/ab67616d0000b27327645f4be53466f0a62a6b3e",
+   "art_small": "https://i.scdn.co/image/ab67616d0000485127645f4be53466f0a62a6b3e",
+   "url": "https://open.spotify.com/track/59k0VPRjNwVg6P9HVHMW2N",
+   "duration_ms": 266279,
+   "popularity": null,
+   "played_at": "2026-12-17T07:34:12.549Z"
+  },
+  {
+   "id": "0EAnqEVLCcbRj3TXa6UC0K",
+   "name": "Tuu",
+   "artists": [
+    "Harrdy Sandhu",
+    "Rony Ajnali",
+    "Gill Machhrai",
+    "MixSingh"
+   ],
+   "album": "Tuu",
+   "year": "2026",
+   "art": "https://i.scdn.co/image/ab67616d0000b27326db11d13fafca4638ccb61f",
+   "art_small": "https://i.scdn.co/image/ab67616d0000485126db11d13fafca4638ccb61f",
+   "url": "https://open.spotify.com/track/0EAnqEVLCcbRj3TXa6UC0K",
+   "duration_ms": 201854,
+   "popularity": null,
+   "played_at": "2026-12-17T07:29:45.777Z"
+  },
+  {
+   "id": "0mwAlZqPUWpZJIut93y40W",
+   "name": "Mann Mera",
+   "artists": [
+    "Gajendra Verma"
+   ],
+   "album": "Table No. 21 (Original Motion Picture Soundtrack)",
+   "year": "2013",
+   "art": "https://i.scdn.co/image/ab67616d0000b273f2d0db770d8cd316f760a2f2",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851f2d0db770d8cd316f760a2f2",
+   "url": "https://open.spotify.com/track/0mwAlZqPUWpZJIut93y40W",
+   "duration_ms": 200120,
+   "popularity": null,
+   "played_at": "2026-12-15T04:18:17.113Z"
+  },
+  {
+   "id": "0rk2X5TAhraBC5aCIXK2Rq",
+   "name": "Samjhawan",
+   "artists": [
+    "Jawad Ahmad",
+    "Shaarib Toshi",
     "Arijit Singh",
-    "Amitabh Bhattacharya"
+    "Shreya Ghoshal"
    ],
-   "album": "Udta Teer (Original Motion Picture Soundtrack)",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273765858150b49389c64064f2c",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851765858150b49389c64064f2c",
-   "url": "https://open.spotify.com/track/2oxJR1QaLRhLMDVZGhf2y2",
-   "duration_ms": 217764,
+   "album": "Samjhawan",
+   "year": "2014",
+   "art": "https://i.scdn.co/image/ab67616d0000b2738a7ae7092464f6685355dc3c",
+   "art_small": "https://i.scdn.co/image/ab67616d000048518a7ae7092464f6685355dc3c",
+   "url": "https://open.spotify.com/track/0rk2X5TAhraBC5aCIXK2Rq",
+   "duration_ms": 269184,
    "popularity": null,
-   "played_at": "2026-11-28T07:41:22.632Z"
+   "played_at": "2026-12-15T03:57:36.359Z"
   },
   {
-   "id": "7CLYyEz0QhDevkWyJ33MhW",
-   "name": "Isharey",
+   "id": "5ThyDv6aRVU8AH4vXQNldF",
+   "name": "Finding Her",
    "artists": [
-    "AtharvaMusic",
-    "Shubham J"
+    "Kushagra",
+    "Bharath",
+    "Saaheal"
    ],
-   "album": "Isharey",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273e676aa8e4a1da4ca02c04549",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851e676aa8e4a1da4ca02c04549",
-   "url": "https://open.spotify.com/track/7CLYyEz0QhDevkWyJ33MhW",
-   "duration_ms": 152232,
-   "popularity": null,
-   "played_at": "2026-11-28T07:37:44.382Z"
-  },
-  {
-   "id": "7CLYyEz0QhDevkWyJ33MhW",
-   "name": "Isharey",
-   "artists": [
-    "AtharvaMusic",
-    "Shubham J"
-   ],
-   "album": "Isharey",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273e676aa8e4a1da4ca02c04549",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851e676aa8e4a1da4ca02c04549",
-   "url": "https://open.spotify.com/track/7CLYyEz0QhDevkWyJ33MhW",
-   "duration_ms": 152232,
-   "popularity": null,
-   "played_at": "2026-11-24T03:50:18.195Z"
-  },
-  {
-   "id": "0ShD5dxdAfDHx01sm20ybX",
-   "name": "Meri Kahani",
-   "artists": [
-    "Atif Aslam"
-   ],
-   "album": "Meri Kahani",
-   "year": "2007",
-   "art": "https://i.scdn.co/image/ab67616d0000b273a694f14fd76d98a7a28f1648",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851a694f14fd76d98a7a28f1648",
-   "url": "https://open.spotify.com/track/0ShD5dxdAfDHx01sm20ybX",
-   "duration_ms": 192920,
-   "popularity": null,
-   "played_at": "2026-11-24T03:37:55.727Z"
-  },
-  {
-   "id": "1lORkxEMmsCZqhoxcmk3A3",
-   "name": "Nothing",
-   "artists": [
-    "Bruno Major"
-   ],
-   "album": "To Let A Good Thing Die",
-   "year": "2020",
-   "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-   "url": "https://open.spotify.com/track/1lORkxEMmsCZqhoxcmk3A3",
-   "duration_ms": 162797,
-   "popularity": null,
-   "played_at": "2026-11-23T04:20:22.033Z"
-  },
-  {
-   "id": "07koEqsKHZTlGVMC9eoEjO",
-   "name": "The Most Beautiful Thing",
-   "artists": [
-    "Bruno Major"
-   ],
-   "album": "To Let A Good Thing Die",
-   "year": "2020",
-   "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-   "url": "https://open.spotify.com/track/07koEqsKHZTlGVMC9eoEjO",
-   "duration_ms": 235426,
-   "popularity": null,
-   "played_at": "2026-11-23T04:18:20.382Z"
-  },
-  {
-   "id": "3ThbiGsMJGSLOUHVxyFQQk",
-   "name": "Old Soul",
-   "artists": [
-    "Bruno Major"
-   ],
-   "album": "To Let A Good Thing Die",
-   "year": "2020",
-   "art": "https://i.scdn.co/image/ab67616d0000b273e321a69d7454d9365c667187",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851e321a69d7454d9365c667187",
-   "url": "https://open.spotify.com/track/3ThbiGsMJGSLOUHVxyFQQk",
-   "duration_ms": 186666,
-   "popularity": null,
-   "played_at": "2026-11-23T04:14:24.926Z"
-  },
-  {
-   "id": "0ShD5dxdAfDHx01sm20ybX",
-   "name": "Meri Kahani",
-   "artists": [
-    "Atif Aslam"
-   ],
-   "album": "Meri Kahani",
-   "year": "2007",
-   "art": "https://i.scdn.co/image/ab67616d0000b273a694f14fd76d98a7a28f1648",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851a694f14fd76d98a7a28f1648",
-   "url": "https://open.spotify.com/track/0ShD5dxdAfDHx01sm20ybX",
-   "duration_ms": 192920,
-   "popularity": null,
-   "played_at": "2026-11-23T04:10:14.470Z"
-  },
-  {
-   "id": "4uAQEXmgvtEDKQgeyYrlUd",
-   "name": "Tum Se Tum Tak",
-   "artists": [
-    "Niyam"
-   ],
-   "album": "Tum Se Tum Tak",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273d9ec72f6881955432b329f32",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851d9ec72f6881955432b329f32",
-   "url": "https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd",
-   "duration_ms": 157043,
-   "popularity": null,
-   "played_at": "2026-11-23T04:06:44.708Z"
-  },
-  {
-   "id": "0ShD5dxdAfDHx01sm20ybX",
-   "name": "Meri Kahani",
-   "artists": [
-    "Atif Aslam"
-   ],
-   "album": "Meri Kahani",
-   "year": "2007",
-   "art": "https://i.scdn.co/image/ab67616d0000b273a694f14fd76d98a7a28f1648",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851a694f14fd76d98a7a28f1648",
-   "url": "https://open.spotify.com/track/0ShD5dxdAfDHx01sm20ybX",
-   "duration_ms": 192920,
-   "popularity": null,
-   "played_at": "2026-11-23T04:04:05.644Z"
-  },
-  {
-   "id": "0ShD5dxdAfDHx01sm20ybX",
-   "name": "Meri Kahani",
-   "artists": [
-    "Atif Aslam"
-   ],
-   "album": "Meri Kahani",
-   "year": "2007",
-   "art": "https://i.scdn.co/image/ab67616d0000b273a694f14fd76d98a7a28f1648",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851a694f14fd76d98a7a28f1648",
-   "url": "https://open.spotify.com/track/0ShD5dxdAfDHx01sm20ybX",
-   "duration_ms": 192920,
-   "popularity": null,
-   "played_at": "2026-11-22T01:55:25.162Z"
-  },
-  {
-   "id": "0ShD5dxdAfDHx01sm20ybX",
-   "name": "Meri Kahani",
-   "artists": [
-    "Atif Aslam"
-   ],
-   "album": "Meri Kahani",
-   "year": "2007",
-   "art": "https://i.scdn.co/image/ab67616d0000b273a694f14fd76d98a7a28f1648",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851a694f14fd76d98a7a28f1648",
-   "url": "https://open.spotify.com/track/0ShD5dxdAfDHx01sm20ybX",
-   "duration_ms": 192920,
-   "popularity": null,
-   "played_at": "2026-11-21T17:42:38.181Z"
-  },
-  {
-   "id": "3hMdtLDIwu5ixAsLKIKaeY",
-   "name": "Tere Liye",
-   "artists": [
-    "Karneast"
-   ],
-   "album": "Tere Liye",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273c978b4bdf1c0a0b447a8c8ff",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851c978b4bdf1c0a0b447a8c8ff",
-   "url": "https://open.spotify.com/track/3hMdtLDIwu5ixAsLKIKaeY",
-   "duration_ms": 213333,
-   "popularity": null,
-   "played_at": "2026-11-21T17:11:05.187Z"
-  },
-  {
-   "id": "6zKfCYrWM2XrfNLWuG4AKZ",
-   "name": "Man Chala",
-   "artists": [
-    "Saahel"
-   ],
-   "album": "Man Chala",
+   "album": "Finding Her",
    "year": "2025",
-   "art": "https://i.scdn.co/image/ab67616d0000b273398a6d0e6cf4ce7bb92c4399",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851398a6d0e6cf4ce7bb92c4399",
-   "url": "https://open.spotify.com/track/6zKfCYrWM2XrfNLWuG4AKZ",
-   "duration_ms": 179203,
+   "art": "https://i.scdn.co/image/ab67616d0000b273292341cd3e621d7f9171331f",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851292341cd3e621d7f9171331f",
+   "url": "https://open.spotify.com/track/5ThyDv6aRVU8AH4vXQNldF",
+   "duration_ms": 207000,
    "popularity": null,
-   "played_at": "2026-11-21T17:07:31.268Z"
+   "played_at": "2026-12-15T03:53:06.607Z"
   },
   {
-   "id": "50N55VTSyLiGupY8q0n0QO",
-   "name": "Jaan Ho Meri",
+   "id": "0eLtIxPRNJfsmehITZ1qaJ",
+   "name": "Sahiba",
    "artists": [
-    "The Realfreedom"
+    "Aditya Rikhari"
    ],
-   "album": "Jaan Ho Meri",
+   "album": "Sahiba",
+   "year": "2023",
+   "art": "https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7",
+   "art_small": "https://i.scdn.co/image/ab67616d000048510a47bbe7141fdfe0eb2cdba7",
+   "url": "https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ",
+   "duration_ms": 190098,
+   "popularity": null,
+   "played_at": "2026-12-15T03:42:29.143Z"
+  },
+  {
+   "id": "3gixnmepHSsyAuho34rprN",
+   "name": "Khat",
+   "artists": [
+    "Navjot Ahuja"
+   ],
+   "album": "Khat",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b273d421c37d9cf4bbee71844c24",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851d421c37d9cf4bbee71844c24",
+   "url": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN",
+   "duration_ms": 296222,
+   "popularity": null,
+   "played_at": "2026-12-15T03:39:18.622Z"
+  },
+  {
+   "id": "1bMkimTb47umgNP6xCi4A1",
+   "name": "Arz Kiya Hai | Coke Studio Bharat",
+   "artists": [
+    "Anuv Jain"
+   ],
+   "album": "Arz Kiya Hai | Coke Studio Bharat",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b27325fa2d19b2363a9520a34409",
+   "art_small": "https://i.scdn.co/image/ab67616d0000485125fa2d19b2363a9520a34409",
+   "url": "https://open.spotify.com/track/1bMkimTb47umgNP6xCi4A1",
+   "duration_ms": 294500,
+   "popularity": null,
+   "played_at": "2026-12-15T03:34:21.816Z"
+  },
+  {
+   "id": "5MCbGWnNLLjoHpbDO3BOgi",
+   "name": "Gehra Hua",
+   "artists": [
+    "Shashwat Sachdev",
+    "Arijit Singh",
+    "Irshad Kamil",
+    "Armaan Khan"
+   ],
+   "album": "Dhurandhar",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b273ce21daa535d4c25bdbde68e7",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851ce21daa535d4c25bdbde68e7",
+   "url": "https://open.spotify.com/track/5MCbGWnNLLjoHpbDO3BOgi",
+   "duration_ms": 362400,
+   "popularity": null,
+   "played_at": "2026-12-15T03:29:26.857Z"
+  },
+  {
+   "id": "2chmRmAiEmWcBfEmD0b5DA",
+   "name": "Jahaan",
+   "artists": [
+    "Lost Stories",
+    "JAI DHIR"
+   ],
+   "album": "Marigold Soundsystem II",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b273d685344464dc82ddd17814a2",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851d685344464dc82ddd17814a2",
+   "url": "https://open.spotify.com/track/2chmRmAiEmWcBfEmD0b5DA",
+   "duration_ms": 206181,
+   "popularity": null,
+   "played_at": "2026-12-14T14:27:28.092Z"
+  },
+  {
+   "id": "0EAnqEVLCcbRj3TXa6UC0K",
+   "name": "Tuu",
+   "artists": [
+    "Harrdy Sandhu",
+    "Rony Ajnali",
+    "Gill Machhrai",
+    "MixSingh"
+   ],
+   "album": "Tuu",
    "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b27346a8b70d440a16cdc70e3c76",
-   "art_small": "https://i.scdn.co/image/ab67616d0000485146a8b70d440a16cdc70e3c76",
-   "url": "https://open.spotify.com/track/50N55VTSyLiGupY8q0n0QO",
-   "duration_ms": 153255,
+   "art": "https://i.scdn.co/image/ab67616d0000b27326db11d13fafca4638ccb61f",
+   "art_small": "https://i.scdn.co/image/ab67616d0000485126db11d13fafca4638ccb61f",
+   "url": "https://open.spotify.com/track/0EAnqEVLCcbRj3TXa6UC0K",
+   "duration_ms": 201854,
    "popularity": null,
-   "played_at": "2026-11-21T17:04:31.448Z"
+   "played_at": "2026-12-14T14:15:43.785Z"
   },
   {
-   "id": "7JUzCgsYHtXZeUffhUxeIn",
-   "name": "Tanha Main",
+   "id": "0rk2X5TAhraBC5aCIXK2Rq",
+   "name": "Samjhawan",
    "artists": [
-    "AMAN"
+    "Jawad Ahmad",
+    "Shaarib Toshi",
+    "Arijit Singh",
+    "Shreya Ghoshal"
    ],
-   "album": "Tanha Main",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b2737cf4d134cffa97c01890c0f5",
-   "art_small": "https://i.scdn.co/image/ab67616d000048517cf4d134cffa97c01890c0f5",
-   "url": "https://open.spotify.com/track/7JUzCgsYHtXZeUffhUxeIn",
-   "duration_ms": 209947,
+   "album": "Samjhawan",
+   "year": "2014",
+   "art": "https://i.scdn.co/image/ab67616d0000b2738a7ae7092464f6685355dc3c",
+   "art_small": "https://i.scdn.co/image/ab67616d000048518a7ae7092464f6685355dc3c",
+   "url": "https://open.spotify.com/track/0rk2X5TAhraBC5aCIXK2Rq",
+   "duration_ms": 269184,
    "popularity": null,
-   "played_at": "2026-11-21T16:59:36.435Z"
+   "played_at": "2026-12-14T03:48:11.409Z"
   },
   {
-   "id": "4r4oQiB8CEOqeGugFAC0qJ",
-   "name": "Mile Jo Sukoon",
+   "id": "5thVzD79BxlDTYy0LfHzvu",
+   "name": "Zaroor",
    "artists": [
-    "KhoslaRaghu"
+    "Aparshakti Khurana",
+    "Savi Kahlon"
    ],
-   "album": "Mile Jo Sukoon",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b2737ba1279a84a832061e62d1c8",
-   "art_small": "https://i.scdn.co/image/ab67616d000048517ba1279a84a832061e62d1c8",
-   "url": "https://open.spotify.com/track/4r4oQiB8CEOqeGugFAC0qJ",
-   "duration_ms": 256000,
-   "popularity": null,
-   "played_at": "2026-11-21T16:55:37.430Z"
-  },
-  {
-   "id": "1m6Imfd0czoOn0j2viX3S3",
-   "name": "⁠Vaari Varsi",
-   "artists": [
-    "Kunal Rawal",
-    "Akshay & IP",
-    "IP Singh"
-   ],
-   "album": "Sehra",
+   "album": "Zaroor",
    "year": "2024",
-   "art": "https://i.scdn.co/image/ab67616d0000b273c3eb359e7a7149d8205ba21f",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851c3eb359e7a7149d8205ba21f",
-   "url": "https://open.spotify.com/track/1m6Imfd0czoOn0j2viX3S3",
-   "duration_ms": 182419,
+   "art": "https://i.scdn.co/image/ab67616d0000b273237d1d1fd586f53a9f6b20aa",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851237d1d1fd586f53a9f6b20aa",
+   "url": "https://open.spotify.com/track/5thVzD79BxlDTYy0LfHzvu",
+   "duration_ms": 175448,
    "popularity": null,
-   "played_at": "2026-11-21T16:51:20.940Z"
+   "played_at": "2026-12-14T03:32:59.695Z"
   },
   {
-   "id": "0tW2gwaRzFQQrgr2UCO56G",
-   "name": "Alfaaz",
+   "id": "6Jv7kjGkhY2fT4yuBF3aTz",
+   "name": "Lover, You Should've Come Over",
    "artists": [
-    "Hamza Malik",
-    "Zain Zohaib"
+    "Jeff Buckley"
    ],
-   "album": "Alfaaz",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b2736e9e64025043feb3999aa13b",
-   "art_small": "https://i.scdn.co/image/ab67616d000048516e9e64025043feb3999aa13b",
-   "url": "https://open.spotify.com/track/0tW2gwaRzFQQrgr2UCO56G",
-   "duration_ms": 184373,
+   "album": "Grace",
+   "year": "1994",
+   "art": "https://i.scdn.co/image/ab67616d0000b273afc2d1d2c8703a10aeded0af",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851afc2d1d2c8703a10aeded0af",
+   "url": "https://open.spotify.com/track/6Jv7kjGkhY2fT4yuBF3aTz",
+   "duration_ms": 404213,
    "popularity": null,
-   "played_at": "2026-11-21T16:48:07.127Z"
+   "played_at": "2026-12-13T15:12:13.306Z"
   },
   {
-   "id": "4uAQEXmgvtEDKQgeyYrlUd",
-   "name": "Tum Se Tum Tak",
+   "id": "3NmDBb9kNIEmhJFfxOBzQt",
+   "name": "Mahakaal",
    "artists": [
-    "Niyam"
+    "B Praak",
+    "Jaani"
    ],
-   "album": "Tum Se Tum Tak",
-   "year": "2026",
-   "art": "https://i.scdn.co/image/ab67616d0000b273d9ec72f6881955432b329f32",
-   "art_small": "https://i.scdn.co/image/ab67616d00004851d9ec72f6881955432b329f32",
-   "url": "https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd",
-   "duration_ms": 157043,
+   "album": "Mahakaal",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b273b3cc086fbdacfbfec4580a70",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851b3cc086fbdacfbfec4580a70",
+   "url": "https://open.spotify.com/track/3NmDBb9kNIEmhJFfxOBzQt",
+   "duration_ms": 284857,
    "popularity": null,
-   "played_at": "2026-11-21T16:45:02.335Z"
+   "played_at": "2026-12-13T05:31:32.145Z"
+  },
+  {
+   "id": "0eK2HYwYcf2zlAS1TPXmqp",
+   "name": "Kaun Mahadev",
+   "artists": [
+    "Raanjha",
+    "Lucky"
+   ],
+   "album": "Kaun Mahadev",
+   "year": "2024",
+   "art": "https://i.scdn.co/image/ab67616d0000b27303f342d2f455c39205f99ea8",
+   "art_small": "https://i.scdn.co/image/ab67616d0000485103f342d2f455c39205f99ea8",
+   "url": "https://open.spotify.com/track/0eK2HYwYcf2zlAS1TPXmqp",
+   "duration_ms": 244173,
+   "popularity": null,
+   "played_at": "2026-12-13T05:14:33.114Z"
+  },
+  {
+   "id": "3gixnmepHSsyAuho34rprN",
+   "name": "Khat",
+   "artists": [
+    "Navjot Ahuja"
+   ],
+   "album": "Khat",
+   "year": "2025",
+   "art": "https://i.scdn.co/image/ab67616d0000b273d421c37d9cf4bbee71844c24",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851d421c37d9cf4bbee71844c24",
+   "url": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN",
+   "duration_ms": 296222,
+   "popularity": null,
+   "played_at": "2026-12-13T05:10:28.415Z"
+  },
+  {
+   "id": "5q9U4XGWaZM3ULo4IqnG47",
+   "name": "Breathless Hanuman Chalisa",
+   "artists": [
+    "Shankar Mahadevan"
+   ],
+   "album": "Breathless Hanuman Chalisa",
+   "year": "2022",
+   "art": "https://i.scdn.co/image/ab67616d0000b2739da675641e89aa39f91ec637",
+   "art_small": "https://i.scdn.co/image/ab67616d000048519da675641e89aa39f91ec637",
+   "url": "https://open.spotify.com/track/5q9U4XGWaZM3ULo4IqnG47",
+   "duration_ms": 225268,
+   "popularity": null,
+   "played_at": "2026-12-13T05:05:31.703Z"
+  },
+  {
+   "id": "50EDY0zGZteoBy3hORXSba",
+   "name": "Tere Paas Main - Female Version (From \"Main Vaapas Aaunga\")",
+   "artists": [
+    "A.R. Rahman",
+    "Irshad Kamil",
+    "Deepali Sahay"
+   ],
+   "album": "Main Vaapas Aaunga (Original Motion Picture Soundtrack)",
+   "year": "2026",
+   "art": "https://i.scdn.co/image/ab67616d0000b2735ae699c44f1026890868db68",
+   "art_small": "https://i.scdn.co/image/ab67616d000048515ae699c44f1026890868db68",
+   "url": "https://open.spotify.com/track/50EDY0zGZteoBy3hORXSba",
+   "duration_ms": 244647,
+   "popularity": null,
+   "played_at": "2026-12-13T05:01:45.874Z"
+  },
+  {
+   "id": "0IL8EWOZztmfiCnvlhP9tM",
+   "name": "Hanju (From \"Dar-E-Nijaat\")",
+   "artists": [
+    "Osaf Fateh Ali Khan"
+   ],
+   "album": "Hanju (From \"Dar-E-Nijaat\")",
+   "year": "2026",
+   "art": "https://i.scdn.co/image/ab67616d0000b273ca36862cc710154a681aa8c6",
+   "art_small": "https://i.scdn.co/image/ab67616d00004851ca36862cc710154a681aa8c6",
+   "url": "https://open.spotify.com/track/0IL8EWOZztmfiCnvlhP9tM",
+   "duration_ms": 68888,
+   "popularity": null,
+   "played_at": "2026-12-13T04:52:45.076Z"
   }
  ]
 }
